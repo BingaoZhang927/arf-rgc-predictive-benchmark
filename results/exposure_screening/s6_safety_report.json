@@ -1,0 +1,470 @@
+{
+  "study": "S6 thermal and mechanical screening estimate",
+  "scientific_scope": {
+    "analysis_type": "thermal_mechanical_screening_estimate",
+    "is_regulatory_clearance": false,
+    "is_clinical_safety_claim": false,
+    "duty_cycle_status": "hypothetical_scenarios_unless_protocol_timing_is_verified",
+    "limitations": [
+      "Adiabatic temperature rise omits heat diffusion and perfusion.",
+      "Thermal Index is not calculated.",
+      "The 1% and 10% duty cycles are hypothetical scenarios unless the experimental repeat timing is independently verified.",
+      "Reference comparisons do not establish ocular or regulatory clearance."
+    ]
+  },
+  "protocol": {
+    "pulse_duration_s": 0.1,
+    "assumed_duty_cycle_1pct": 0.01,
+    "assumed_duty_cycle_10pct": 0.1,
+    "duty_cycle_note": "Hypothetical scenarios; not inferred from verified experimental repeat timing.",
+    "tissue_rho_kg_m3": 1050.0,
+    "tissue_c_m_s": 1540.0,
+    "tissue_cp_J_kg_K": 3600.0,
+    "note": "Ex vivo retina/ACSF screening assumptions; no perfusion model."
+  },
+  "limits": {
+    "FDA_MI": 1.9,
+    "FDA_ISPTA_W_cm2": 0.72,
+    "NCRP_delta_T_C": 1.0,
+    "ophthalmic_MI_reference": 0.23,
+    "ophthalmic_ISPTA_W_cm2_reference": 0.05,
+    "ophthalmic_TI_reference": 1.0,
+    "reference_note": "Values are screening comparators only and are not evidence of regulatory or ocular safety clearance."
+  },
+  "frequencies": {
+    "1.9": {
+      "freq_mhz": 1.9,
+      "alpha_dB_cm": 0.5549499111212711,
+      "alpha_Np_m": 6.38901578541643,
+      "isppa_range_W_cm2": [
+        11.12,
+        120.05
+      ],
+      "key_points": {
+        "min": {
+          "isppa_W_cm2": 11.12,
+          "pnp_MPa": 0.5996839167428121,
+          "MI": 0.43505643916985975,
+          "MI_pass": true,
+          "MI_ophthalmic_pass": false,
+          "ISPTA_assumed_1pct_W_cm2": 0.1112,
+          "ISPTA_assumed_10pct_W_cm2": 1.1119999999999999,
+          "ISPTA_assumed_1pct_general_reference_pass": true,
+          "ISPTA_assumed_10pct_general_reference_pass": false,
+          "ISPTA_assumed_1pct_ophthalmic_reference_pass": false,
+          "ISPTA_assumed_10pct_ophthalmic_reference_pass": false,
+          "delta_T_C": 0.037590399753349574,
+          "delta_T_pass": true
+        },
+        "ec50": {
+          "isppa_W_cm2": 50.0,
+          "pnp_MPa": 1.2716131487209463,
+          "MI": 0.9225251387246568,
+          "MI_pass": true,
+          "MI_ophthalmic_pass": false,
+          "ISPTA_assumed_1pct_W_cm2": 0.5,
+          "ISPTA_assumed_10pct_W_cm2": 5.0,
+          "ISPTA_assumed_1pct_general_reference_pass": true,
+          "ISPTA_assumed_10pct_general_reference_pass": false,
+          "ISPTA_assumed_1pct_ophthalmic_reference_pass": false,
+          "ISPTA_assumed_10pct_ophthalmic_reference_pass": false,
+          "delta_T_C": 0.16902158162477326,
+          "delta_T_pass": true
+        },
+        "max": {
+          "isppa_W_cm2": 120.05,
+          "pnp_MPa": 1.970384987762544,
+          "MI": 1.4294675121950318,
+          "MI_pass": true,
+          "MI_ophthalmic_pass": false,
+          "ISPTA_assumed_1pct_W_cm2": 1.2005,
+          "ISPTA_assumed_10pct_W_cm2": 12.005,
+          "ISPTA_assumed_1pct_general_reference_pass": false,
+          "ISPTA_assumed_10pct_general_reference_pass": false,
+          "ISPTA_assumed_1pct_ophthalmic_reference_pass": false,
+          "ISPTA_assumed_10pct_ophthalmic_reference_pass": false,
+          "delta_T_C": 0.4058208174810806,
+          "delta_T_pass": true
+        }
+      },
+      "mi_exceeds_1p9_at_isppa": 212.2822627723875,
+      "ispta_assumed_1pct_exceeds_general_reference_at_isppa": 72.27319512288074,
+      "ispta_assumed_10pct_exceeds_general_reference_at_isppa": 11.120000000000001,
+      "delta_T_exceeds_1C_at_isppa": null
+    },
+    "15.0": {
+      "freq_mhz": 15.0,
+      "alpha_dB_cm": 6.354951241038517,
+      "alpha_Np_m": 73.16315036885237,
+      "isppa_range_W_cm2": [
+        0.164,
+        41.73
+      ],
+      "key_points": {
+        "min": {
+          "isppa_W_cm2": 0.164,
+          "pnp_MPa": 0.07282691810038373,
+          "MI": 0.018803829397226513,
+          "MI_pass": true,
+          "MI_ophthalmic_pass": true,
+          "ISPTA_assumed_1pct_W_cm2": 0.0016400000000000002,
+          "ISPTA_assumed_10pct_W_cm2": 0.0164,
+          "ISPTA_assumed_1pct_general_reference_pass": true,
+          "ISPTA_assumed_10pct_general_reference_pass": true,
+          "ISPTA_assumed_1pct_ophthalmic_reference_pass": true,
+          "ISPTA_assumed_10pct_ophthalmic_reference_pass": true,
+          "delta_T_C": 0.006348548497614703,
+          "delta_T_pass": true
+        },
+        "ec50": {
+          "isppa_W_cm2": 4.0,
+          "pnp_MPa": 0.3596665122026236,
+          "MI": 0.09286549412995118,
+          "MI_pass": true,
+          "MI_ophthalmic_pass": true,
+          "ISPTA_assumed_1pct_W_cm2": 0.04,
+          "ISPTA_assumed_10pct_W_cm2": 0.4,
+          "ISPTA_assumed_1pct_general_reference_pass": true,
+          "ISPTA_assumed_10pct_general_reference_pass": true,
+          "ISPTA_assumed_1pct_ophthalmic_reference_pass": true,
+          "ISPTA_assumed_10pct_ophthalmic_reference_pass": false,
+          "delta_T_C": 0.15484264628328542,
+          "delta_T_pass": true
+        },
+        "max": {
+          "isppa_W_cm2": 41.73,
+          "pnp_MPa": 1.1617005638287345,
+          "MI": 0.2999497957992303,
+          "MI_pass": true,
+          "MI_ophthalmic_pass": false,
+          "ISPTA_assumed_1pct_W_cm2": 0.4173,
+          "ISPTA_assumed_10pct_W_cm2": 4.173,
+          "ISPTA_assumed_1pct_general_reference_pass": true,
+          "ISPTA_assumed_10pct_general_reference_pass": false,
+          "ISPTA_assumed_1pct_ophthalmic_reference_pass": false,
+          "ISPTA_assumed_10pct_ophthalmic_reference_pass": false,
+          "delta_T_C": 1.6153959073503752,
+          "delta_T_pass": false
+        }
+      },
+      "mi_exceeds_1p9_at_isppa": null,
+      "ispta_assumed_1pct_exceeds_general_reference_at_isppa": 72.74666529767332,
+      "ispta_assumed_10pct_exceeds_general_reference_at_isppa": 7.2169116675929335,
+      "delta_T_exceeds_1C_at_isppa": 26.123747146582172
+    },
+    "43.0": {
+      "freq_mhz": 43.0,
+      "alpha_dB_cm": 22.02,
+      "alpha_Np_m": 253.51139765139305,
+      "isppa_range_W_cm2": [
+        0.06,
+        66.62
+      ],
+      "key_points": {
+        "min": {
+          "isppa_W_cm2": 0.06,
+          "pnp_MPa": 0.04404997162314637,
+          "MI": 0.006717557695721627,
+          "MI_pass": true,
+          "MI_ophthalmic_pass": true,
+          "ISPTA_assumed_1pct_W_cm2": 0.0006,
+          "ISPTA_assumed_10pct_W_cm2": 0.006,
+          "ISPTA_assumed_1pct_general_reference_pass": true,
+          "ISPTA_assumed_10pct_general_reference_pass": true,
+          "ISPTA_assumed_1pct_ophthalmic_reference_pass": true,
+          "ISPTA_assumed_10pct_ophthalmic_reference_pass": true,
+          "delta_T_C": 0.008047980877822002,
+          "delta_T_pass": true
+        },
+        "ec50": {
+          "isppa_W_cm2": 5.0,
+          "pnp_MPa": 0.402119385257662,
+          "MI": 0.06132263135481932,
+          "MI_pass": true,
+          "MI_ophthalmic_pass": true,
+          "ISPTA_assumed_1pct_W_cm2": 0.05,
+          "ISPTA_assumed_10pct_W_cm2": 0.5,
+          "ISPTA_assumed_1pct_general_reference_pass": true,
+          "ISPTA_assumed_10pct_general_reference_pass": true,
+          "ISPTA_assumed_1pct_ophthalmic_reference_pass": false,
+          "ISPTA_assumed_10pct_ophthalmic_reference_pass": false,
+          "delta_T_C": 0.6706650731518335,
+          "delta_T_pass": true
+        },
+        "max": {
+          "isppa_W_cm2": 66.62,
+          "pnp_MPa": 1.467818381135759,
+          "MI": 0.22384020463112148,
+          "MI_pass": true,
+          "MI_ophthalmic_pass": true,
+          "ISPTA_assumed_1pct_W_cm2": 0.6662,
+          "ISPTA_assumed_10pct_W_cm2": 6.662000000000001,
+          "ISPTA_assumed_1pct_general_reference_pass": true,
+          "ISPTA_assumed_10pct_general_reference_pass": false,
+          "ISPTA_assumed_1pct_ophthalmic_reference_pass": false,
+          "ISPTA_assumed_10pct_ophthalmic_reference_pass": false,
+          "delta_T_C": 8.93594143467503,
+          "delta_T_pass": false
+        }
+      },
+      "mi_exceeds_1p9_at_isppa": null,
+      "ispta_assumed_1pct_exceeds_general_reference_at_isppa": 72.96016765303304,
+      "ispta_assumed_10pct_exceeds_general_reference_at_isppa": 7.308618229844289,
+      "delta_T_exceeds_1C_at_isppa": 7.537859458032611
+    }
+  },
+  "summary": {
+    "MI_all_pass_at_max_ISPPA": true,
+    "ISPTA_assumed_1pct_all_below_general_reference_at_max_ISPPA": false,
+    "ISPTA_assumed_10pct_all_below_general_reference_at_max_ISPPA": false,
+    "ophthalmic_MI_all_pass_at_EC50": false,
+    "ophthalmic_ISPTA_assumed_1pct_all_pass_at_EC50": false,
+    "notes": [
+      "All pass/fail fields are screening comparisons, not clearance decisions.",
+      "ISPTA uses hypothetical 1% and 10% duty-cycle scenarios.",
+      "Delta T is a no-diffusion, no-perfusion single-pulse estimate."
+    ]
+  },
+  "general_diagnostic_screen": {
+    "MI_all_pass_at_max_ISPPA": true,
+    "ISPTA_assumed_1pct_all_below_reference_at_max_ISPPA": false,
+    "ISPTA_assumed_10pct_all_below_reference_at_max_ISPPA": false,
+    "delta_T_adiabatic_screen": "single-pulse upper bound; no diffusion or perfusion",
+    "context": "ex vivo protocol screen; not a clinical translation claim"
+  },
+  "ophthalmic_reference_screen": {
+    "MI_reference": 0.23,
+    "ISPTA_W_cm2_reference": 0.05,
+    "TI_reference": 1.0,
+    "MI_all_pass_at_EC50": false,
+    "ISPTA_assumed_1pct_all_below_reference_at_EC50": false,
+    "context": "translation-screening references only; TI was not computed"
+  },
+  "not_regulatory_clearance": true,
+  "artifact_schema_version": 4,
+  "study_contract": {
+    "schema_version": 1,
+    "study": "s6_thermal_mechanical_screening",
+    "threshold_profile": "not_applicable_safety_screen",
+    "parameters": {
+      "protocol": {
+        "pulse_duration_s": 0.1,
+        "assumed_duty_cycle_1pct": 0.01,
+        "assumed_duty_cycle_10pct": 0.1,
+        "scenario_status": "hypothetical_unless_experimental_repeat_timing_is_verified",
+        "cp_J_kg_K": 3600.0
+      },
+      "frequency_mhz": [
+        1.9,
+        15.0,
+        43.0
+      ],
+      "isppa_ranges_W_cm2": {
+        "43.0": [
+          0.06,
+          66.62
+        ],
+        "15.0": [
+          0.164,
+          41.73
+        ],
+        "1.9": [
+          11.12,
+          120.05
+        ]
+      },
+      "isppa_key_points_W_cm2": {
+        "43.0": {
+          "min": 0.06,
+          "ec50": 5.0,
+          "max": 66.62
+        },
+        "15.0": {
+          "min": 0.164,
+          "ec50": 4.0,
+          "max": 41.73
+        },
+        "1.9": {
+          "min": 11.12,
+          "ec50": 50.0,
+          "max": 120.05
+        }
+      },
+      "screening_references": {
+        "MI": 1.9,
+        "ISPTA_W_cm2": 0.72,
+        "delta_T_C": 1.0,
+        "ophthalmic_MI": 0.23,
+        "ophthalmic_ISPTA_W_cm2": 0.05,
+        "ophthalmic_TI_not_computed": 1.0
+      },
+      "thermal_model": "single_pulse_adiabatic_no_diffusion_no_perfusion"
+    },
+    "backend": "deterministic_numpy",
+    "seed": 0,
+    "config_fingerprint": "647628367b35a8e748b6e9a93da952a745e75e53ccd3b3b27dfe6c0ce7d51705",
+    "source_fingerprint": "ceaeffb8e4a99be2e044852752cadf99215f5adde5b24dada65882ad39209254",
+    "input_fingerprint": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "environment_fingerprint": "a307601ffa23858c59c42d26ac0576e6ff1178bd49aaaf7c519f7157fcf141cb",
+    "identity_sha256": "582fd223904f4e8195ec297defb844bfb73bc15e86d8f35c0d531c354e00a793",
+    "source_files": {
+      "src/menz_core/acoustics.py": "8acba499ce395bf04dcaf92a62e5dfdde02b5294aeff6773064c80471a5823b6",
+      "src/menz_core/config.py": "f2258cf780a9ccb7067583b10b5d8ad645c9786edea5654ef4594f642a71122c",
+      "src/menz_core/paths.py": "5a59e92f8752cdbd1ae497ad242bc933e4abd3024c4f66ddb598f6b3d54b1f43",
+      "src/menz_core/provenance.py": "1334223835ce6eb1de22c976ff3040a4f7cdc5a880669403c0009e5b0693a1a9",
+      "src/menz_core/studies/s6_thermal_safety.py": "685955a9fa75d4a0744f47df714258c79e3f2ef38c6d279d9f6cf1e629768a43"
+    },
+    "input_files": {},
+    "environment": {
+      "python": {
+        "version": "3.13.5",
+        "implementation": "CPython",
+        "platform": "Windows-10-10.0.19045-SP0"
+      },
+      "packages": {
+        "menz_core": "0.1.0",
+        "numpy": "2.1.3",
+        "numba": "0.61.0",
+        "scipy": "1.15.3",
+        "matplotlib": "3.10.0"
+      }
+    }
+  },
+  "provenance": {
+    "timestamp_utc": "2026-07-13T13:42:46.658590+00:00",
+    "command": [
+      "src/menz_core/studies/s6_thermal_safety.py",
+      "--outdir",
+      "results/s6_thermal_safety_v4"
+    ],
+    "python": {
+      "version": "3.13.5",
+      "implementation": "CPython",
+      "platform": "Windows-10-10.0.19045-SP0"
+    },
+    "packages": {
+      "menz_core": "0.1.0",
+      "numpy": "2.1.3",
+      "numba": "0.61.0",
+      "scipy": "1.15.3",
+      "matplotlib": "3.10.0"
+    },
+    "git": {
+      "available": false,
+      "error": "Command '['git', 'rev-parse', 'HEAD']' returned non-zero exit status 128."
+    },
+    "parameters": {
+      "protocol": {
+        "pulse_duration_s": 0.1,
+        "assumed_duty_cycle_1pct": 0.01,
+        "assumed_duty_cycle_10pct": 0.1,
+        "scenario_status": "hypothetical_unless_experimental_repeat_timing_is_verified",
+        "cp_J_kg_K": 3600.0
+      },
+      "frequency_mhz": [
+        1.9,
+        15.0,
+        43.0
+      ],
+      "isppa_ranges_W_cm2": {
+        "43.0": [
+          0.06,
+          66.62
+        ],
+        "15.0": [
+          0.164,
+          41.73
+        ],
+        "1.9": [
+          11.12,
+          120.05
+        ]
+      },
+      "isppa_key_points_W_cm2": {
+        "43.0": {
+          "min": 0.06,
+          "ec50": 5.0,
+          "max": 66.62
+        },
+        "15.0": {
+          "min": 0.164,
+          "ec50": 4.0,
+          "max": 41.73
+        },
+        "1.9": {
+          "min": 11.12,
+          "ec50": 50.0,
+          "max": 120.05
+        }
+      },
+      "screening_references": {
+        "MI": 1.9,
+        "ISPTA_W_cm2": 0.72,
+        "delta_T_C": 1.0,
+        "ophthalmic_MI": 0.23,
+        "ophthalmic_ISPTA_W_cm2": 0.05,
+        "ophthalmic_TI_not_computed": 1.0
+      },
+      "thermal_model": "single_pulse_adiabatic_no_diffusion_no_perfusion"
+    },
+    "seeds": [],
+    "inputs": {},
+    "sources": {
+      "src/menz_core/acoustics.py": "8acba499ce395bf04dcaf92a62e5dfdde02b5294aeff6773064c80471a5823b6",
+      "src/menz_core/config.py": "f2258cf780a9ccb7067583b10b5d8ad645c9786edea5654ef4594f642a71122c",
+      "src/menz_core/paths.py": "5a59e92f8752cdbd1ae497ad242bc933e4abd3024c4f66ddb598f6b3d54b1f43",
+      "src/menz_core/provenance.py": "1334223835ce6eb1de22c976ff3040a4f7cdc5a880669403c0009e5b0693a1a9",
+      "src/menz_core/studies/s6_thermal_safety.py": "685955a9fa75d4a0744f47df714258c79e3f2ef38c6d279d9f6cf1e629768a43"
+    },
+    "source_fingerprint": "ceaeffb8e4a99be2e044852752cadf99215f5adde5b24dada65882ad39209254",
+    "config_snapshot": {
+      "LEGACY_S_HALF_LOGNORMAL": {
+        "43.0": [
+          -0.01,
+          1.5
+        ],
+        "15.0": [
+          0.5,
+          0.8
+        ],
+        "1.9": [
+          0.56,
+          1.0
+        ]
+      },
+      "LOCKED_THRESHOLD_PROFILE": {
+        "43.0": [
+          -0.25,
+          1.0
+        ],
+        "15.0": [
+          -0.25,
+          1.0
+        ],
+        "1.9": [
+          -0.25,
+          1.0
+        ]
+      },
+      "NOISE_BY_FREQ": {
+        "1.9": 0.5,
+        "15.0": 0.3,
+        "43.0": 0.3
+      },
+      "NOISE_MODEL": "ornstein_uhlenbeck_exact",
+      "NOISE_OU_TAU_MS": 5.0,
+      "HH_BIAS_UA_CM2": 3.5,
+      "HH_PULSE_ON_MS": 100.0,
+      "HH_SIM_DUR_MS": 150.0,
+      "MECH_K_G_MAX_MS_CM2": 0.2,
+      "MECH_K_RATIO": 30.0,
+      "MECH_K_SLOPE_RATIO": 0.08,
+      "MECH_G_MAX": 0.0,
+      "DIRECT_MECH_COMPARATOR_G_MAX_MS_CM2": 0.15
+    },
+    "output_files": [
+      "s6_safety_report.json",
+      "fig_s6_thermal_safety.png"
+    ]
+  }
+}

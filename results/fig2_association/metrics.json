@@ -1,0 +1,170 @@
+{
+  "artifact_schema_version": 3,
+  "study": "Fig. 5c independent association analysis",
+  "scientific_scope": {
+    "relationship": "tissue_displacement_population_response_association",
+    "is_hh_calibration": false,
+    "is_membrane_threshold_estimate": false,
+    "interpretation": "Independent empirical shape association between digitised tissue displacement and population response; it does not calibrate the HH model or estimate a membrane activation threshold."
+  },
+  "data_source": "csv",
+  "n_scatter_points": 9,
+  "used_scipy": true,
+  "model": "sigmoid_exp",
+  "x0_um": 0.099813,
+  "k": 22.327318,
+  "x_inh_um": 16.824686,
+  "r2_fit": 0.989949,
+  "threshold": 0.95,
+  "pass": true,
+  "note": "R2 computed on rate normalised to per-array max (shape comparison, displacement clamped to >=0)",
+  "study_contract": {
+    "schema_version": 1,
+    "study": "fig5c_tissue_displacement_population_response_association",
+    "threshold_profile": "not_applicable_independent_association",
+    "parameters": {
+      "model": "sigmoid_exp",
+      "displacement_clamp_um": 0.0,
+      "response_normalization": "divide_by_observed_array_max",
+      "fit_curve_normalization": "divide_by_fitted_curve_max",
+      "fit_curve_points": 300,
+      "acceptance_r2_threshold": 0.95,
+      "n_scatter_points": 9,
+      "data_source_mode": "csv"
+    },
+    "backend": "scipy_curve_fit",
+    "seed": 0,
+    "config_fingerprint": "647628367b35a8e748b6e9a93da952a745e75e53ccd3b3b27dfe6c0ce7d51705",
+    "source_fingerprint": "77125b5954d00073c15af2eb7e02edd7e734b6b9fed4f517658ac778d5d19d00",
+    "input_fingerprint": "1cfb1f674388ce615061e2456336411d0829b9f6295ca6bf3eb9f9d329e4e73b",
+    "environment_fingerprint": "a307601ffa23858c59c42d26ac0576e6ff1178bd49aaaf7c519f7157fcf141cb",
+    "identity_sha256": "1fb8b728b5e4edce9fc56b5f2b39272721d15c5adfe52c6a9feaba693e6df738",
+    "source_files": {
+      "src/menz_core/config.py": "f2258cf780a9ccb7067583b10b5d8ad645c9786edea5654ef4594f642a71122c",
+      "src/menz_core/data_io.py": "61591a521a7a55e625fe3505635c226a97abaa0fbd643d7ceb618dd850698992",
+      "src/menz_core/fig5c.py": "773d8cf1cfb9951fb4fa1fb236663fe15a82c8ec977ca03cc73338b096f2c7cb",
+      "src/menz_core/metrics.py": "fa1d28b92dc42ee024107136ac5f2301f651ef0c8cbf87e3630d9ef9f9388e8e",
+      "src/menz_core/paths.py": "5a59e92f8752cdbd1ae497ad242bc933e4abd3024c4f66ddb598f6b3d54b1f43",
+      "src/menz_core/provenance.py": "1334223835ce6eb1de22c976ff3040a4f7cdc5a880669403c0009e5b0693a1a9"
+    },
+    "input_files": {
+      "data/Menz_2019_Figure5c.csv": "f41acda7be26b61c35f77266033852e77b4dc928fcd4f0bc087d605a79f7aa3e"
+    },
+    "environment": {
+      "python": {
+        "version": "3.13.5",
+        "implementation": "CPython",
+        "platform": "Windows-10-10.0.19045-SP0"
+      },
+      "packages": {
+        "menz_core": "0.1.0",
+        "numpy": "2.1.3",
+        "numba": "0.61.0",
+        "scipy": "1.15.3",
+        "matplotlib": "3.10.0"
+      }
+    }
+  },
+  "provenance": {
+    "timestamp_utc": "2026-07-13T13:06:05.779148+00:00",
+    "command": [
+      "src/menz_core/fig5c.py",
+      "run",
+      "fig5c",
+      "--outdir",
+      "results/fig5c_association_v3"
+    ],
+    "python": {
+      "version": "3.13.5",
+      "implementation": "CPython",
+      "platform": "Windows-10-10.0.19045-SP0"
+    },
+    "packages": {
+      "menz_core": "0.1.0",
+      "numpy": "2.1.3",
+      "numba": "0.61.0",
+      "scipy": "1.15.3",
+      "matplotlib": "3.10.0"
+    },
+    "git": {
+      "available": false,
+      "error": "Command '['git', 'rev-parse', 'HEAD']' returned non-zero exit status 128."
+    },
+    "parameters": {
+      "model": "sigmoid_exp",
+      "displacement_clamp_um": 0.0,
+      "response_normalization": "divide_by_observed_array_max",
+      "fit_curve_normalization": "divide_by_fitted_curve_max",
+      "fit_curve_points": 300,
+      "acceptance_r2_threshold": 0.95,
+      "n_scatter_points": 9,
+      "data_source_mode": "csv"
+    },
+    "seeds": [],
+    "inputs": {
+      "data\\Menz_2019_Figure5c.csv": {
+        "sha256": "f41acda7be26b61c35f77266033852e77b4dc928fcd4f0bc087d605a79f7aa3e"
+      }
+    },
+    "sources": {
+      "src/menz_core/config.py": "f2258cf780a9ccb7067583b10b5d8ad645c9786edea5654ef4594f642a71122c",
+      "src/menz_core/data_io.py": "61591a521a7a55e625fe3505635c226a97abaa0fbd643d7ceb618dd850698992",
+      "src/menz_core/fig5c.py": "773d8cf1cfb9951fb4fa1fb236663fe15a82c8ec977ca03cc73338b096f2c7cb",
+      "src/menz_core/metrics.py": "fa1d28b92dc42ee024107136ac5f2301f651ef0c8cbf87e3630d9ef9f9388e8e",
+      "src/menz_core/paths.py": "5a59e92f8752cdbd1ae497ad242bc933e4abd3024c4f66ddb598f6b3d54b1f43",
+      "src/menz_core/provenance.py": "1334223835ce6eb1de22c976ff3040a4f7cdc5a880669403c0009e5b0693a1a9"
+    },
+    "source_fingerprint": "77125b5954d00073c15af2eb7e02edd7e734b6b9fed4f517658ac778d5d19d00",
+    "config_snapshot": {
+      "LEGACY_S_HALF_LOGNORMAL": {
+        "43.0": [
+          -0.01,
+          1.5
+        ],
+        "15.0": [
+          0.5,
+          0.8
+        ],
+        "1.9": [
+          0.56,
+          1.0
+        ]
+      },
+      "LOCKED_THRESHOLD_PROFILE": {
+        "43.0": [
+          -0.25,
+          1.0
+        ],
+        "15.0": [
+          -0.25,
+          1.0
+        ],
+        "1.9": [
+          -0.25,
+          1.0
+        ]
+      },
+      "NOISE_BY_FREQ": {
+        "1.9": 0.5,
+        "15.0": 0.3,
+        "43.0": 0.3
+      },
+      "NOISE_MODEL": "ornstein_uhlenbeck_exact",
+      "NOISE_OU_TAU_MS": 5.0,
+      "HH_BIAS_UA_CM2": 3.5,
+      "HH_PULSE_ON_MS": 100.0,
+      "HH_SIM_DUR_MS": 150.0,
+      "MECH_K_G_MAX_MS_CM2": 0.2,
+      "MECH_K_RATIO": 30.0,
+      "MECH_K_SLOPE_RATIO": 0.08,
+      "MECH_G_MAX": 0.0,
+      "DIRECT_MECH_COMPARATOR_G_MAX_MS_CM2": 0.15
+    },
+    "output_files": [
+      "metrics.json",
+      "fit_curve.csv",
+      "model_curve.csv",
+      "fig5c.png"
+    ]
+  }
+}

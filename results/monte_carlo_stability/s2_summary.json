@@ -1,0 +1,233 @@
+{
+  "study": "Monte Carlo stability of the nested-selected model",
+  "interpretation": "Seeds quantify numerical Monte Carlo stability, not experimental replication.",
+  "n_seeds": 30,
+  "seeds": [
+    242,
+    243,
+    244,
+    245,
+    246,
+    247,
+    248,
+    249,
+    250,
+    251,
+    252,
+    253,
+    254,
+    255,
+    256,
+    257,
+    258,
+    259,
+    260,
+    261,
+    262,
+    263,
+    264,
+    265,
+    266,
+    267,
+    268,
+    269,
+    270,
+    271
+  ],
+  "nlpd_mean": -1.6587951320976415,
+  "nlpd_sd": 0.13989088858420953,
+  "rmse_mean": 0.046692411478885226,
+  "rmse_sd": 0.00529119839858557,
+  "maximum_pointwise_sd_on_response_scale": 0.03793479114882645,
+  "observation_mapping_refit_per_seed": false,
+  "validation_source": "results/nested_predictive_validation_v1",
+  "validation_summary_sha256": "a302ef2277840746c235e665eb00bd08a80583a92e91610ab8e78905054bc249",
+  "validation_summary_fingerprint": "abe0aa3599a35125b28c7ec242ef1aa9dff6cf4448bf53141aaf127253fc6d28",
+  "response_metric": "mean_active_window_spike_count_per_neuron_trial",
+  "selected_candidate_id": "shared_mu_m0p25_sigma_0p6__ae_0p35__ai_0p14__ou_0p4__kon_g_0p2__r_30__s_0p096",
+  "selected_parameters": {
+    "threshold_profile_id": "shared_mu_m0p25_sigma_0p6",
+    "threshold_mu_log": -0.25,
+    "threshold_sigma_log": 0.6,
+    "synaptic_a_e": 0.35,
+    "synaptic_a_i": 0.14,
+    "shared_ou_std": 0.4,
+    "k_enabled": true,
+    "k_g_max": 0.2,
+    "k_threshold_ratio": 30.0,
+    "k_slope_ratio": 0.096
+  },
+  "n_neurons": 60,
+  "k_trials": 3,
+  "cache_reused": false,
+  "observation_model": {
+    "slope_a": 0.07982064406939587,
+    "intercept_b": 0.046152850878158104,
+    "tau": 0.02783353623207895,
+    "shared_across_mechanisms": true,
+    "refit_for_alternatives": false
+  },
+  "provenance": {
+    "timestamp_utc": "2026-07-16T14:06:39.079061+00:00",
+    "command": [
+      "src/menz_core/studies/nested_downstream.py",
+      "--validation-dir",
+      "results/nested_predictive_validation_v1",
+      "--workers",
+      "6"
+    ],
+    "python": {
+      "version": "3.13.5",
+      "implementation": "CPython",
+      "platform": "Windows-10-10.0.19045-SP0"
+    },
+    "packages": {
+      "menz_core": "0.1.0",
+      "numpy": "2.1.3",
+      "numba": "0.61.0",
+      "scipy": "1.15.3",
+      "matplotlib": "3.10.0"
+    },
+    "git": {
+      "available": true,
+      "commit": "3646f90a8aac4eb1ec92b2a8bd9270e06af10e83",
+      "dirty": true,
+      "status_short": "?? results/diagnostic_pre_cache_identity_20260716/\n?? results/diagnostic_pre_full_source_context_20260716/\n?? results/nested_predictive_validation_v1/\n?? results/s3_k_ablation_nested_v1/\n?? results/s4_model_comparison_nested_v1/"
+    },
+    "parameters": {
+      "study_id": "nested_s2_monte_carlo",
+      "selected_parameters": {
+        "threshold_profile_id": "shared_mu_m0p25_sigma_0p6",
+        "threshold_mu_log": -0.25,
+        "threshold_sigma_log": 0.6,
+        "synaptic_a_e": 0.35,
+        "synaptic_a_i": 0.14,
+        "shared_ou_std": 0.4,
+        "k_enabled": true,
+        "k_g_max": 0.2,
+        "k_threshold_ratio": 30.0,
+        "k_slope_ratio": 0.096
+      },
+      "observation_model": {
+        "slope_a": 0.07982064406939587,
+        "intercept_b": 0.046152850878158104,
+        "tau": 0.02783353623207895,
+        "shared_across_mechanisms": true,
+        "refit_for_alternatives": false
+      }
+    },
+    "seeds": [
+      242,
+      243,
+      244,
+      245,
+      246,
+      247,
+      248,
+      249,
+      250,
+      251,
+      252,
+      253,
+      254,
+      255,
+      256,
+      257,
+      258,
+      259,
+      260,
+      261,
+      262,
+      263,
+      264,
+      265,
+      266,
+      267,
+      268,
+      269,
+      270,
+      271
+    ],
+    "inputs": {
+      "results/nested_predictive_validation_v1/nested_validation_summary.json": {
+        "sha256": "a302ef2277840746c235e665eb00bd08a80583a92e91610ab8e78905054bc249"
+      },
+      "results/s4_model_comparison_nested_v1/mechanism_predictions.npz": {
+        "sha256": "8a4d023957e1e1dd061d39da424ce9d09e50b69590cb712076b9b555cb8db7e1"
+      }
+    },
+    "sources": {
+      "src/menz_core/acoustics.py": "8acba499ce395bf04dcaf92a62e5dfdde02b5294aeff6773064c80471a5823b6",
+      "src/menz_core/config.py": "f2258cf780a9ccb7067583b10b5d8ad645c9786edea5654ef4594f642a71122c",
+      "src/menz_core/data_io.py": "61591a521a7a55e625fe3505635c226a97abaa0fbd643d7ceb618dd850698992",
+      "src/menz_core/fig7c.py": "ac5e01207d4cb4c0e0d9d8fb507f96dc5c9d8ed73d414390c528368fe606bf66",
+      "src/menz_core/hh_model.py": "2ccfca73aae1498e1af7a0afe518623efec825358263cdd36acf9c55ae1b4f12",
+      "src/menz_core/mechanics.py": "82a5fb9062362695ebac3505b7410c1fb2fa2cb46df5267ca52d371a92520f03",
+      "src/menz_core/metrics.py": "fa1d28b92dc42ee024107136ac5f2301f651ef0c8cbf87e3630d9ef9f9388e8e",
+      "src/menz_core/observation_model.py": "4be8f811aafb114ae2d70828155c599603c28ea2d30a3ca152816c19ade0839d",
+      "src/menz_core/paths.py": "5a59e92f8752cdbd1ae497ad242bc933e4abd3024c4f66ddb598f6b3d54b1f43",
+      "src/menz_core/studies/common.py": "6dbce4aab42acc9f958b9a0a95e2cb4de6574b5b8230af9b407249d36b6b4e1c",
+      "src/menz_core/studies/nested_downstream.py": "946b049be4f24cbeddbe434b4f552329ddca3c601b401a700a4ddce259c9f99d",
+      "src/menz_core/studies/nested_predictive_validation.py": "8e31b8246d60203702a0382c3af9b76bc5cf2cda990e3da83ac437a5df9abaf4",
+      "src/menz_core/studies/s4_observation_model_comparison.py": "aa1f51736025f5d617516d74c194a3cc9f9065ce4d1ba71efc8b65b5e5925450"
+    },
+    "source_fingerprint": "44043f944cfe68d356444ecc35c0f090dbf5a0187e3755db96bc5c2d78d27098",
+    "config_snapshot": {
+      "LEGACY_S_HALF_LOGNORMAL": {
+        "43.0": [
+          -0.01,
+          1.5
+        ],
+        "15.0": [
+          0.5,
+          0.8
+        ],
+        "1.9": [
+          0.56,
+          1.0
+        ]
+      },
+      "LOCKED_THRESHOLD_PROFILE": {
+        "43.0": [
+          -0.25,
+          1.0
+        ],
+        "15.0": [
+          -0.25,
+          1.0
+        ],
+        "1.9": [
+          -0.25,
+          1.0
+        ]
+      },
+      "NOISE_BY_FREQ": {
+        "1.9": 0.5,
+        "15.0": 0.3,
+        "43.0": 0.3
+      },
+      "NOISE_MODEL": "ornstein_uhlenbeck_exact",
+      "NOISE_OU_TAU_MS": 5.0,
+      "HH_BIAS_UA_CM2": 3.5,
+      "HH_PULSE_ON_MS": 100.0,
+      "HH_SIM_DUR_MS": 150.0,
+      "MECH_K_G_MAX_MS_CM2": 0.2,
+      "MECH_K_RATIO": 30.0,
+      "MECH_K_SLOPE_RATIO": 0.08,
+      "MECH_G_MAX": 0.0,
+      "DIRECT_MECH_COMPARATOR_G_MAX_MS_CM2": 0.15
+    },
+    "output_files": [
+      "s2_seed_stability.csv",
+      "s2_pointwise_stability.csv",
+      "s2_summary.json"
+    ],
+    "source_hash_algorithm": "sha256-normalised-lf-v1"
+  },
+  "release_provenance_relock": {
+    "metadata_only": true,
+    "numerical_outputs_modified": false,
+    "source_commit": "3646f90a8aac4eb1ec92b2a8bd9270e06af10e83",
+    "reason": "Canonicalise line-ending-independent source hashes and remove worktree-specific absolute paths."
+  }
+}

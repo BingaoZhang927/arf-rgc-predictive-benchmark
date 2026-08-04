@@ -1,0 +1,993 @@
+{
+  "study": "Nested leave-one-frequency-out model-selection assessment",
+  "study_id": "nested_leave_one_frequency_out_model_selection",
+  "mode": "full",
+  "authoritative_for_manuscript": true,
+  "response_metric": "mean_active_window_spike_count_per_neuron_trial",
+  "selection_rule": {
+    "search": "Fixed-order block coordinate search: threshold profile, synaptic amplitudes, shared OU amplitude, then K branch.",
+    "maximum_rounds": 3,
+    "early_stop": "stop after a complete round leaves the selection unchanged",
+    "score": "training-frequency Gaussian NLL after refitting shared a, b, and tau",
+    "tie_break": "prefer K-OFF, then lexicographically smaller candidate id",
+    "held_out_frequency_used_for_selection": false
+  },
+  "candidate_library_status": "Fixed before this reanalysis but not prospectively preregistered.",
+  "parameters": {
+    "mode": "full",
+    "workers": 6,
+    "block_order": [
+      "threshold",
+      "synaptic",
+      "ou",
+      "k"
+    ],
+    "maximum_rounds": 3,
+    "selection_seeds": [
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51
+    ],
+    "validation_seeds_by_frequency": {
+      "43": [
+        142,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148,
+        149,
+        150,
+        151
+      ],
+      "15": [
+        152,
+        153,
+        154,
+        155,
+        156,
+        157,
+        158,
+        159,
+        160,
+        161
+      ],
+      "1.9": [
+        162,
+        163,
+        164,
+        165,
+        166,
+        167,
+        168,
+        169,
+        170,
+        171
+      ]
+    },
+    "final_seeds": [
+      242,
+      243,
+      244,
+      245,
+      246,
+      247,
+      248,
+      249,
+      250,
+      251,
+      252,
+      253,
+      254,
+      255,
+      256,
+      257,
+      258,
+      259,
+      260,
+      261,
+      262,
+      263,
+      264,
+      265,
+      266,
+      267,
+      268,
+      269,
+      270,
+      271
+    ],
+    "selection_n_neurons": 15,
+    "selection_k_trials": 2,
+    "final_n_neurons": 60,
+    "final_k_trials": 3,
+    "threshold_candidate_count": 42,
+    "a_e_grid": [
+      0.28,
+      0.35,
+      0.42
+    ],
+    "a_i_grid": [
+      0.112,
+      0.14,
+      0.168
+    ],
+    "shared_ou_grid": [
+      0.3,
+      0.4,
+      0.5
+    ],
+    "k_g_grid": [
+      0.1,
+      0.2,
+      0.35,
+      0.5,
+      1.0
+    ],
+    "k_threshold_ratio_grid": [
+      24.0,
+      30.0,
+      36.0
+    ],
+    "k_slope_ratio_grid": [
+      0.064,
+      0.08,
+      0.096
+    ]
+  },
+  "seed_partition": {
+    "selection": [
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51
+    ],
+    "validation_by_frequency": {
+      "43": [
+        142,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148,
+        149,
+        150,
+        151
+      ],
+      "15": [
+        152,
+        153,
+        154,
+        155,
+        156,
+        157,
+        158,
+        159,
+        160,
+        161
+      ],
+      "1.9": [
+        162,
+        163,
+        164,
+        165,
+        166,
+        167,
+        168,
+        169,
+        170,
+        171
+      ]
+    },
+    "final": [
+      242,
+      243,
+      244,
+      245,
+      246,
+      247,
+      248,
+      249,
+      250,
+      251,
+      252,
+      253,
+      254,
+      255,
+      256,
+      257,
+      258,
+      259,
+      260,
+      261,
+      262,
+      263,
+      264,
+      265,
+      266,
+      267,
+      268,
+      269,
+      270,
+      271
+    ],
+    "overlap": []
+  },
+  "lofo": {
+    "folds": [
+      {
+        "held_out_frequency_mhz": "43",
+        "training_frequency_mhz": [
+          "15",
+          "1.9"
+        ],
+        "selected_candidate_id": "shared_mu_0_sigma_0p6__ae_0p35__ai_0p14__ou_0p3__kon_g_1__r_24__s_0p064",
+        "selected_parameters": {
+          "threshold_profile_id": "shared_mu_0_sigma_0p6",
+          "threshold_mu_log": 0.0,
+          "threshold_sigma_log": 0.6,
+          "synaptic_a_e": 0.35,
+          "synaptic_a_i": 0.14,
+          "shared_ou_std": 0.3,
+          "k_enabled": true,
+          "k_g_max": 1.0,
+          "k_threshold_ratio": 24.0,
+          "k_slope_ratio": 0.064
+        },
+        "search_converged": true,
+        "search_rounds_completed": 2,
+        "validation_seeds": [
+          142,
+          143,
+          144,
+          145,
+          146,
+          147,
+          148,
+          149,
+          150,
+          151
+        ],
+        "observation_slope_a": 0.08577021784795655,
+        "observation_intercept_b": 0.07459420623347,
+        "observation_tau": 0.014444376975869169,
+        "training_nll": -27.576311046063626,
+        "training_nlpd": -1.8384207364042418,
+        "held_out_nll": -7.218226129548786,
+        "held_out_nlpd": -0.7218226129548786,
+        "null_held_out_nll": 0.7921604229431055,
+        "null_held_out_nlpd": 0.07921604229431055,
+        "delta_nlpd_model_minus_null": -0.8010386552491893,
+        "q2_lofo": 0.8647733945349783,
+        "rmse": 0.0961210084384332,
+        "prediction_interval_coverage_95": 0.7,
+        "n_held_out_points": 10,
+        "cache_digest": "124661b95fd0372be113728063094a8e45448e207338e42c2b25ef139ccbf7e5",
+        "cache_reused": false
+      },
+      {
+        "held_out_frequency_mhz": "15",
+        "training_frequency_mhz": [
+          "43",
+          "1.9"
+        ],
+        "selected_candidate_id": "shared_mu_m0p25_sigma_0p6__ae_0p35__ai_0p14__ou_0p3__kon_g_0p2__r_30__s_0p096",
+        "selected_parameters": {
+          "threshold_profile_id": "shared_mu_m0p25_sigma_0p6",
+          "threshold_mu_log": -0.25,
+          "threshold_sigma_log": 0.6,
+          "synaptic_a_e": 0.35,
+          "synaptic_a_i": 0.14,
+          "shared_ou_std": 0.3,
+          "k_enabled": true,
+          "k_g_max": 0.2,
+          "k_threshold_ratio": 30.0,
+          "k_slope_ratio": 0.096
+        },
+        "search_converged": true,
+        "search_rounds_completed": 2,
+        "validation_seeds": [
+          152,
+          153,
+          154,
+          155,
+          156,
+          157,
+          158,
+          159,
+          160,
+          161
+        ],
+        "observation_slope_a": 0.0808490542127876,
+        "observation_intercept_b": 0.053177999632133655,
+        "observation_tau": 0.022793571264672487,
+        "training_nll": -28.041936343956785,
+        "training_nlpd": -1.752621021497299,
+        "held_out_nll": -14.519446682463744,
+        "held_out_nlpd": -1.6132718536070827,
+        "null_held_out_nll": 0.5151693811353607,
+        "null_held_out_nlpd": 0.05724104234837341,
+        "delta_nlpd_model_minus_null": -1.670512895955456,
+        "q2_lofo": 0.9596497069590331,
+        "rmse": 0.05144339221366251,
+        "prediction_interval_coverage_95": 0.8888888888888888,
+        "n_held_out_points": 9,
+        "cache_digest": "1f1644f0e14890e4a1e0dc536e8ca243c84680c88d0410b195cc827be40e34ad",
+        "cache_reused": false
+      },
+      {
+        "held_out_frequency_mhz": "1.9",
+        "training_frequency_mhz": [
+          "43",
+          "15"
+        ],
+        "selected_candidate_id": "shared_mu_m0p25_sigma_0p6__ae_0p35__ai_0p168__ou_0p5__kon_g_0p2__r_36__s_0p096",
+        "selected_parameters": {
+          "threshold_profile_id": "shared_mu_m0p25_sigma_0p6",
+          "threshold_mu_log": -0.25,
+          "threshold_sigma_log": 0.6,
+          "synaptic_a_e": 0.35,
+          "synaptic_a_i": 0.168,
+          "shared_ou_std": 0.5,
+          "k_enabled": true,
+          "k_g_max": 0.2,
+          "k_threshold_ratio": 36.0,
+          "k_slope_ratio": 0.096
+        },
+        "search_converged": true,
+        "search_rounds_completed": 3,
+        "validation_seeds": [
+          162,
+          163,
+          164,
+          165,
+          166,
+          167,
+          168,
+          169,
+          170,
+          171
+        ],
+        "observation_slope_a": 0.07830303802822991,
+        "observation_intercept_b": 0.047140492979039536,
+        "observation_tau": 0.0,
+        "training_nll": -42.95793617857793,
+        "training_nlpd": -2.2609440093988384,
+        "held_out_nll": -2.511132709343129,
+        "held_out_nlpd": -0.4185221182238548,
+        "null_held_out_nll": 0.2652412015832655,
+        "null_held_out_nlpd": 0.04420686693054424,
+        "delta_nlpd_model_minus_null": -0.46272898515439903,
+        "q2_lofo": 0.9341140255410553,
+        "rmse": 0.06490572041958129,
+        "prediction_interval_coverage_95": 0.5,
+        "n_held_out_points": 6,
+        "cache_digest": "f6d5a39ad4500420363715854209b175402ebd241eda0e30cbf7e72845739e91",
+        "cache_reused": false
+      }
+    ],
+    "overall": {
+      "n_held_out_points": 25,
+      "total_nll": -24.24880552135566,
+      "nlpd": -0.9699522208542264,
+      "null_total_nll": 1.5725710056617317,
+      "null_nlpd": 0.06290284022646926,
+      "delta_nlpd_model_minus_null": -1.0328550610806957,
+      "q2_lofo": 0.9146208164416939,
+      "rmse": 0.07522946266280546,
+      "mean_prediction_better_than_null": true,
+      "predictive_density_better_than_null": true
+    }
+  },
+  "full_data_calibration": {
+    "selected_candidate_id": "shared_mu_m0p25_sigma_0p6__ae_0p35__ai_0p14__ou_0p4__kon_g_0p2__r_30__s_0p096",
+    "selected_parameters": {
+      "threshold_profile_id": "shared_mu_m0p25_sigma_0p6",
+      "threshold_mu_log": -0.25,
+      "threshold_sigma_log": 0.6,
+      "synaptic_a_e": 0.35,
+      "synaptic_a_i": 0.14,
+      "shared_ou_std": 0.4,
+      "k_enabled": true,
+      "k_g_max": 0.2,
+      "k_threshold_ratio": 30.0,
+      "k_slope_ratio": 0.096
+    },
+    "search_converged": true,
+    "search_rounds_completed": 2,
+    "selection_screen_nll": -45.64843110529725,
+    "final_seeds": [
+      242,
+      243,
+      244,
+      245,
+      246,
+      247,
+      248,
+      249,
+      250,
+      251,
+      252,
+      253,
+      254,
+      255,
+      256,
+      257,
+      258,
+      259,
+      260,
+      261,
+      262,
+      263,
+      264,
+      265,
+      266,
+      267,
+      268,
+      269,
+      270,
+      271
+    ],
+    "n_neurons": 60,
+    "k_trials": 3,
+    "observation_slope_a": 0.07982064406939587,
+    "observation_intercept_b": 0.046152850878158104,
+    "observation_tau": 0.02783353623207895,
+    "full_data_nll": -43.69912354372682,
+    "full_data_nlpd": -1.7479649417490728,
+    "frequency_diagnostics": {
+      "43": {
+        "nll": -20.009349784641294,
+        "nlpd": -2.0009349784641293,
+        "rmse": 0.03194053706982534,
+        "coverage_95": 1.0
+      },
+      "15": {
+        "nll": -16.892397027373196,
+        "nlpd": -1.8769330030414662,
+        "rmse": 0.03952148725341229,
+        "coverage_95": 1.0
+      },
+      "1.9": {
+        "nll": -6.79737673171233,
+        "nlpd": -1.132896121952055,
+        "rmse": 0.061587389039659234,
+        "coverage_95": 0.6666666666666666
+      }
+    },
+    "cache_digest": "86852c59585d72345d35fee7521b3a356046ff58937a77f038815b3b82c564ea",
+    "cache_reused": false,
+    "interpretation": "Full-data calibration fixes the downstream model after nested assessment; it is descriptive rather than out-of-sample evidence."
+  },
+  "downstream_model_parameters": {
+    "threshold_profile_id": "shared_mu_m0p25_sigma_0p6",
+    "threshold_mu_log": -0.25,
+    "threshold_sigma_log": 0.6,
+    "synaptic_a_e": 0.35,
+    "synaptic_a_i": 0.14,
+    "shared_ou_std": 0.4,
+    "k_enabled": true,
+    "k_g_max": 0.2,
+    "k_threshold_ratio": 30.0,
+    "k_slope_ratio": 0.096
+  },
+  "result_interpretation": {
+    "manuscript_position": "cross-frequency mean-response benchmark",
+    "probability_transfer_supported": true,
+    "k_branch_selected": true,
+    "frequency_specific_rescaling_allowed": false
+  },
+  "project_gate": {
+    "mean_prediction_passed": true,
+    "predictive_density_passed": true,
+    "manuscript_position": "cross-frequency mean-response benchmark",
+    "probability_transfer_claim_allowed": true,
+    "frequency_specific_rescaling_allowed": false
+  },
+  "limitations": [
+    "The affine observation map does not establish biological equivalence between simulated active-window spike counts and the published response endpoint.",
+    "The candidate library was fixed before this reanalysis but was informed historically by the three-frequency dataset and is not an independent external validation library.",
+    "Every fold selects threshold, synaptic, shared-OU, and K-branch parameters using training frequencies only.",
+    "Full-data calibration is descriptive and fixes the downstream analysis model after nested assessment."
+  ],
+  "study_contract": {
+    "schema_version": 1,
+    "study": "nested_leave_one_frequency_out_model_selection",
+    "threshold_profile": "nested_shared_grid_candidate",
+    "parameters": {
+      "mode": "full",
+      "workers": 6,
+      "block_order": [
+        "threshold",
+        "synaptic",
+        "ou",
+        "k"
+      ],
+      "maximum_rounds": 3,
+      "selection_seeds": [
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51
+      ],
+      "validation_seeds_by_frequency": {
+        "43": [
+          142,
+          143,
+          144,
+          145,
+          146,
+          147,
+          148,
+          149,
+          150,
+          151
+        ],
+        "15": [
+          152,
+          153,
+          154,
+          155,
+          156,
+          157,
+          158,
+          159,
+          160,
+          161
+        ],
+        "1.9": [
+          162,
+          163,
+          164,
+          165,
+          166,
+          167,
+          168,
+          169,
+          170,
+          171
+        ]
+      },
+      "final_seeds": [
+        242,
+        243,
+        244,
+        245,
+        246,
+        247,
+        248,
+        249,
+        250,
+        251,
+        252,
+        253,
+        254,
+        255,
+        256,
+        257,
+        258,
+        259,
+        260,
+        261,
+        262,
+        263,
+        264,
+        265,
+        266,
+        267,
+        268,
+        269,
+        270,
+        271
+      ],
+      "selection_n_neurons": 15,
+      "selection_k_trials": 2,
+      "final_n_neurons": 60,
+      "final_k_trials": 3,
+      "threshold_candidate_count": 42,
+      "a_e_grid": [
+        0.28,
+        0.35,
+        0.42
+      ],
+      "a_i_grid": [
+        0.112,
+        0.14,
+        0.168
+      ],
+      "shared_ou_grid": [
+        0.3,
+        0.4,
+        0.5
+      ],
+      "k_g_grid": [
+        0.1,
+        0.2,
+        0.35,
+        0.5,
+        1.0
+      ],
+      "k_threshold_ratio_grid": [
+        24.0,
+        30.0,
+        36.0
+      ],
+      "k_slope_ratio_grid": [
+        0.064,
+        0.08,
+        0.096
+      ]
+    },
+    "backend": "population_response_fast_exact_ou_explicit_parameters_v1",
+    "seed": -1,
+    "config_fingerprint": "647628367b35a8e748b6e9a93da952a745e75e53ccd3b3b27dfe6c0ce7d51705",
+    "source_fingerprint": "0a6f5ab9e5631b5b635f3227ac1d606694f3a48210b38e0e6a29011b264d86d0",
+    "input_fingerprint": "876b7ab45105d5984027181db93b01797b8a65079ab21e08c9bb2c978802041c",
+    "environment_fingerprint": "a307601ffa23858c59c42d26ac0576e6ff1178bd49aaaf7c519f7157fcf141cb",
+    "identity_sha256": "96a725c5c94fe2643b40fcbfd60d8b666aa58eab3384340842cbe0d89a4b3ea3",
+    "source_files": {
+      "src/menz_core/acoustics.py": "8acba499ce395bf04dcaf92a62e5dfdde02b5294aeff6773064c80471a5823b6",
+      "src/menz_core/config.py": "f2258cf780a9ccb7067583b10b5d8ad645c9786edea5654ef4594f642a71122c",
+      "src/menz_core/data_io.py": "61591a521a7a55e625fe3505635c226a97abaa0fbd643d7ceb618dd850698992",
+      "src/menz_core/fig7c.py": "ac5e01207d4cb4c0e0d9d8fb507f96dc5c9d8ed73d414390c528368fe606bf66",
+      "src/menz_core/hh_model.py": "2ccfca73aae1498e1af7a0afe518623efec825358263cdd36acf9c55ae1b4f12",
+      "src/menz_core/mechanics.py": "82a5fb9062362695ebac3505b7410c1fb2fa2cb46df5267ca52d371a92520f03",
+      "src/menz_core/metrics.py": "fa1d28b92dc42ee024107136ac5f2301f651ef0c8cbf87e3630d9ef9f9388e8e",
+      "src/menz_core/observation_model.py": "4be8f811aafb114ae2d70828155c599603c28ea2d30a3ca152816c19ade0839d",
+      "src/menz_core/paths.py": "5a59e92f8752cdbd1ae497ad242bc933e4abd3024c4f66ddb598f6b3d54b1f43",
+      "src/menz_core/studies/common.py": "6dbce4aab42acc9f958b9a0a95e2cb4de6574b5b8230af9b407249d36b6b4e1c",
+      "src/menz_core/studies/nested_predictive_validation.py": "8e31b8246d60203702a0382c3af9b76bc5cf2cda990e3da83ac437a5df9abaf4"
+    },
+    "input_files": {
+      "data/Menz_2019_Figure7c.csv": "c055251bb8346e444147f5de2d0938a6be3013a4af7e9585c20d352d1b39b84d"
+    },
+    "environment": {
+      "python": {
+        "version": "3.13.5",
+        "implementation": "CPython",
+        "platform": "Windows-10-10.0.19045-SP0"
+      },
+      "packages": {
+        "menz_core": "0.1.0",
+        "numpy": "2.1.3",
+        "numba": "0.61.0",
+        "scipy": "1.15.3",
+        "matplotlib": "3.10.0"
+      }
+    },
+    "source_hash_algorithm": "sha256-normalised-lf-v1"
+  },
+  "provenance": {
+    "timestamp_utc": "2026-07-16T13:47:56.279072+00:00",
+    "command": [
+      "src/menz_core/studies/nested_predictive_validation.py",
+      "--mode",
+      "full",
+      "--workers",
+      "6",
+      "--outdir",
+      "results/nested_predictive_validation_v1"
+    ],
+    "python": {
+      "version": "3.13.5",
+      "implementation": "CPython",
+      "platform": "Windows-10-10.0.19045-SP0"
+    },
+    "packages": {
+      "menz_core": "0.1.0",
+      "numpy": "2.1.3",
+      "numba": "0.61.0",
+      "scipy": "1.15.3",
+      "matplotlib": "3.10.0"
+    },
+    "git": {
+      "available": true,
+      "commit": "3646f90a8aac4eb1ec92b2a8bd9270e06af10e83",
+      "dirty": true,
+      "status_short": "?? results/diagnostic_pre_cache_identity_20260716/\n?? results/diagnostic_pre_full_source_context_20260716/\n?? results/nested_predictive_validation_v1/"
+    },
+    "parameters": {
+      "mode": "full",
+      "workers": 6,
+      "block_order": [
+        "threshold",
+        "synaptic",
+        "ou",
+        "k"
+      ],
+      "maximum_rounds": 3,
+      "selection_seeds": [
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51
+      ],
+      "validation_seeds_by_frequency": {
+        "43": [
+          142,
+          143,
+          144,
+          145,
+          146,
+          147,
+          148,
+          149,
+          150,
+          151
+        ],
+        "15": [
+          152,
+          153,
+          154,
+          155,
+          156,
+          157,
+          158,
+          159,
+          160,
+          161
+        ],
+        "1.9": [
+          162,
+          163,
+          164,
+          165,
+          166,
+          167,
+          168,
+          169,
+          170,
+          171
+        ]
+      },
+      "final_seeds": [
+        242,
+        243,
+        244,
+        245,
+        246,
+        247,
+        248,
+        249,
+        250,
+        251,
+        252,
+        253,
+        254,
+        255,
+        256,
+        257,
+        258,
+        259,
+        260,
+        261,
+        262,
+        263,
+        264,
+        265,
+        266,
+        267,
+        268,
+        269,
+        270,
+        271
+      ],
+      "selection_n_neurons": 15,
+      "selection_k_trials": 2,
+      "final_n_neurons": 60,
+      "final_k_trials": 3,
+      "threshold_candidate_count": 42,
+      "a_e_grid": [
+        0.28,
+        0.35,
+        0.42
+      ],
+      "a_i_grid": [
+        0.112,
+        0.14,
+        0.168
+      ],
+      "shared_ou_grid": [
+        0.3,
+        0.4,
+        0.5
+      ],
+      "k_g_grid": [
+        0.1,
+        0.2,
+        0.35,
+        0.5,
+        1.0
+      ],
+      "k_threshold_ratio_grid": [
+        24.0,
+        30.0,
+        36.0
+      ],
+      "k_slope_ratio_grid": [
+        0.064,
+        0.08,
+        0.096
+      ]
+    },
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      142,
+      143,
+      144,
+      145,
+      146,
+      147,
+      148,
+      149,
+      150,
+      151,
+      152,
+      153,
+      154,
+      155,
+      156,
+      157,
+      158,
+      159,
+      160,
+      161,
+      162,
+      163,
+      164,
+      165,
+      166,
+      167,
+      168,
+      169,
+      170,
+      171,
+      242,
+      243,
+      244,
+      245,
+      246,
+      247,
+      248,
+      249,
+      250,
+      251,
+      252,
+      253,
+      254,
+      255,
+      256,
+      257,
+      258,
+      259,
+      260,
+      261,
+      262,
+      263,
+      264,
+      265,
+      266,
+      267,
+      268,
+      269,
+      270,
+      271
+    ],
+    "inputs": {
+      "data/Menz_2019_Figure7c.csv": {
+        "sha256": "c055251bb8346e444147f5de2d0938a6be3013a4af7e9585c20d352d1b39b84d"
+      }
+    },
+    "sources": {
+      "src/menz_core/acoustics.py": "8acba499ce395bf04dcaf92a62e5dfdde02b5294aeff6773064c80471a5823b6",
+      "src/menz_core/config.py": "f2258cf780a9ccb7067583b10b5d8ad645c9786edea5654ef4594f642a71122c",
+      "src/menz_core/data_io.py": "61591a521a7a55e625fe3505635c226a97abaa0fbd643d7ceb618dd850698992",
+      "src/menz_core/fig7c.py": "ac5e01207d4cb4c0e0d9d8fb507f96dc5c9d8ed73d414390c528368fe606bf66",
+      "src/menz_core/hh_model.py": "2ccfca73aae1498e1af7a0afe518623efec825358263cdd36acf9c55ae1b4f12",
+      "src/menz_core/mechanics.py": "82a5fb9062362695ebac3505b7410c1fb2fa2cb46df5267ca52d371a92520f03",
+      "src/menz_core/metrics.py": "fa1d28b92dc42ee024107136ac5f2301f651ef0c8cbf87e3630d9ef9f9388e8e",
+      "src/menz_core/observation_model.py": "4be8f811aafb114ae2d70828155c599603c28ea2d30a3ca152816c19ade0839d",
+      "src/menz_core/paths.py": "5a59e92f8752cdbd1ae497ad242bc933e4abd3024c4f66ddb598f6b3d54b1f43",
+      "src/menz_core/studies/common.py": "6dbce4aab42acc9f958b9a0a95e2cb4de6574b5b8230af9b407249d36b6b4e1c",
+      "src/menz_core/studies/nested_predictive_validation.py": "8e31b8246d60203702a0382c3af9b76bc5cf2cda990e3da83ac437a5df9abaf4"
+    },
+    "source_fingerprint": "0a6f5ab9e5631b5b635f3227ac1d606694f3a48210b38e0e6a29011b264d86d0",
+    "config_snapshot": {
+      "LEGACY_S_HALF_LOGNORMAL": {
+        "43.0": [
+          -0.01,
+          1.5
+        ],
+        "15.0": [
+          0.5,
+          0.8
+        ],
+        "1.9": [
+          0.56,
+          1.0
+        ]
+      },
+      "LOCKED_THRESHOLD_PROFILE": {
+        "43.0": [
+          -0.25,
+          1.0
+        ],
+        "15.0": [
+          -0.25,
+          1.0
+        ],
+        "1.9": [
+          -0.25,
+          1.0
+        ]
+      },
+      "NOISE_BY_FREQ": {
+        "1.9": 0.5,
+        "15.0": 0.3,
+        "43.0": 0.3
+      },
+      "NOISE_MODEL": "ornstein_uhlenbeck_exact",
+      "NOISE_OU_TAU_MS": 5.0,
+      "HH_BIAS_UA_CM2": 3.5,
+      "HH_PULSE_ON_MS": 100.0,
+      "HH_SIM_DUR_MS": 150.0,
+      "MECH_K_G_MAX_MS_CM2": 0.2,
+      "MECH_K_RATIO": 30.0,
+      "MECH_K_SLOPE_RATIO": 0.08,
+      "MECH_G_MAX": 0.0,
+      "DIRECT_MECH_COMPARATOR_G_MAX_MS_CM2": 0.15
+    },
+    "output_files": [
+      "nested_search_trace.csv",
+      "fold_parameters.csv",
+      "lofo_predictions.csv",
+      "full_calibration_predictions.csv",
+      "nested_validation_summary.json",
+      "raw_prediction_cache_index.csv",
+      "raw_prediction_cache/*.npz"
+    ],
+    "source_hash_algorithm": "sha256-normalised-lf-v1"
+  },
+  "release_provenance_relock": {
+    "metadata_only": true,
+    "numerical_outputs_modified": false,
+    "source_commit": "3646f90a8aac4eb1ec92b2a8bd9270e06af10e83",
+    "reason": "Canonicalise line-ending-independent source hashes and remove worktree-specific absolute paths."
+  }
+}

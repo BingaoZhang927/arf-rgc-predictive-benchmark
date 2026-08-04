@@ -1,0 +1,1276 @@
+{
+  "schema_version": 1,
+  "artifact_set": "nested_leave_one_frequency_out_v1",
+  "nested_predictive_validation": {
+    "response_metric": "mean_active_window_spike_count_per_neuron_trial",
+    "candidate_library_status": "Fixed before this reanalysis but not prospectively preregistered.",
+    "lofo": {
+      "folds": [
+        {
+          "held_out_frequency_mhz": "43",
+          "training_frequency_mhz": [
+            "15",
+            "1.9"
+          ],
+          "selected_candidate_id": "shared_mu_0_sigma_0p6__ae_0p35__ai_0p14__ou_0p3__kon_g_1__r_24__s_0p064",
+          "selected_parameters": {
+            "threshold_profile_id": "shared_mu_0_sigma_0p6",
+            "threshold_mu_log": 0.0,
+            "threshold_sigma_log": 0.6,
+            "synaptic_a_e": 0.35,
+            "synaptic_a_i": 0.14,
+            "shared_ou_std": 0.3,
+            "k_enabled": true,
+            "k_g_max": 1.0,
+            "k_threshold_ratio": 24.0,
+            "k_slope_ratio": 0.064
+          },
+          "search_converged": true,
+          "search_rounds_completed": 2,
+          "validation_seeds": [
+            142,
+            143,
+            144,
+            145,
+            146,
+            147,
+            148,
+            149,
+            150,
+            151
+          ],
+          "observation_slope_a": 0.08577021784795655,
+          "observation_intercept_b": 0.07459420623347,
+          "observation_tau": 0.014444376975869169,
+          "training_nll": -27.576311046063626,
+          "training_nlpd": -1.8384207364042418,
+          "held_out_nll": -7.218226129548786,
+          "held_out_nlpd": -0.7218226129548786,
+          "null_held_out_nll": 0.7921604229431055,
+          "null_held_out_nlpd": 0.07921604229431055,
+          "delta_nlpd_model_minus_null": -0.8010386552491893,
+          "q2_lofo": 0.8647733945349783,
+          "rmse": 0.0961210084384332,
+          "prediction_interval_coverage_95": 0.7,
+          "n_held_out_points": 10,
+          "cache_digest": "124661b95fd0372be113728063094a8e45448e207338e42c2b25ef139ccbf7e5",
+          "cache_reused": false
+        },
+        {
+          "held_out_frequency_mhz": "15",
+          "training_frequency_mhz": [
+            "43",
+            "1.9"
+          ],
+          "selected_candidate_id": "shared_mu_m0p25_sigma_0p6__ae_0p35__ai_0p14__ou_0p3__kon_g_0p2__r_30__s_0p096",
+          "selected_parameters": {
+            "threshold_profile_id": "shared_mu_m0p25_sigma_0p6",
+            "threshold_mu_log": -0.25,
+            "threshold_sigma_log": 0.6,
+            "synaptic_a_e": 0.35,
+            "synaptic_a_i": 0.14,
+            "shared_ou_std": 0.3,
+            "k_enabled": true,
+            "k_g_max": 0.2,
+            "k_threshold_ratio": 30.0,
+            "k_slope_ratio": 0.096
+          },
+          "search_converged": true,
+          "search_rounds_completed": 2,
+          "validation_seeds": [
+            152,
+            153,
+            154,
+            155,
+            156,
+            157,
+            158,
+            159,
+            160,
+            161
+          ],
+          "observation_slope_a": 0.0808490542127876,
+          "observation_intercept_b": 0.053177999632133655,
+          "observation_tau": 0.022793571264672487,
+          "training_nll": -28.041936343956785,
+          "training_nlpd": -1.752621021497299,
+          "held_out_nll": -14.519446682463744,
+          "held_out_nlpd": -1.6132718536070827,
+          "null_held_out_nll": 0.5151693811353607,
+          "null_held_out_nlpd": 0.05724104234837341,
+          "delta_nlpd_model_minus_null": -1.670512895955456,
+          "q2_lofo": 0.9596497069590331,
+          "rmse": 0.05144339221366251,
+          "prediction_interval_coverage_95": 0.8888888888888888,
+          "n_held_out_points": 9,
+          "cache_digest": "1f1644f0e14890e4a1e0dc536e8ca243c84680c88d0410b195cc827be40e34ad",
+          "cache_reused": false
+        },
+        {
+          "held_out_frequency_mhz": "1.9",
+          "training_frequency_mhz": [
+            "43",
+            "15"
+          ],
+          "selected_candidate_id": "shared_mu_m0p25_sigma_0p6__ae_0p35__ai_0p168__ou_0p5__kon_g_0p2__r_36__s_0p096",
+          "selected_parameters": {
+            "threshold_profile_id": "shared_mu_m0p25_sigma_0p6",
+            "threshold_mu_log": -0.25,
+            "threshold_sigma_log": 0.6,
+            "synaptic_a_e": 0.35,
+            "synaptic_a_i": 0.168,
+            "shared_ou_std": 0.5,
+            "k_enabled": true,
+            "k_g_max": 0.2,
+            "k_threshold_ratio": 36.0,
+            "k_slope_ratio": 0.096
+          },
+          "search_converged": true,
+          "search_rounds_completed": 3,
+          "validation_seeds": [
+            162,
+            163,
+            164,
+            165,
+            166,
+            167,
+            168,
+            169,
+            170,
+            171
+          ],
+          "observation_slope_a": 0.07830303802822991,
+          "observation_intercept_b": 0.047140492979039536,
+          "observation_tau": 0.0,
+          "training_nll": -42.95793617857793,
+          "training_nlpd": -2.2609440093988384,
+          "held_out_nll": -2.511132709343129,
+          "held_out_nlpd": -0.4185221182238548,
+          "null_held_out_nll": 0.2652412015832655,
+          "null_held_out_nlpd": 0.04420686693054424,
+          "delta_nlpd_model_minus_null": -0.46272898515439903,
+          "q2_lofo": 0.9341140255410553,
+          "rmse": 0.06490572041958129,
+          "prediction_interval_coverage_95": 0.5,
+          "n_held_out_points": 6,
+          "cache_digest": "f6d5a39ad4500420363715854209b175402ebd241eda0e30cbf7e72845739e91",
+          "cache_reused": false
+        }
+      ],
+      "overall": {
+        "n_held_out_points": 25,
+        "total_nll": -24.24880552135566,
+        "nlpd": -0.9699522208542264,
+        "null_total_nll": 1.5725710056617317,
+        "null_nlpd": 0.06290284022646926,
+        "delta_nlpd_model_minus_null": -1.0328550610806957,
+        "q2_lofo": 0.9146208164416939,
+        "rmse": 0.07522946266280546,
+        "mean_prediction_better_than_null": true,
+        "predictive_density_better_than_null": true
+      }
+    },
+    "full_data_calibration": {
+      "selected_candidate_id": "shared_mu_m0p25_sigma_0p6__ae_0p35__ai_0p14__ou_0p4__kon_g_0p2__r_30__s_0p096",
+      "selected_parameters": {
+        "threshold_profile_id": "shared_mu_m0p25_sigma_0p6",
+        "threshold_mu_log": -0.25,
+        "threshold_sigma_log": 0.6,
+        "synaptic_a_e": 0.35,
+        "synaptic_a_i": 0.14,
+        "shared_ou_std": 0.4,
+        "k_enabled": true,
+        "k_g_max": 0.2,
+        "k_threshold_ratio": 30.0,
+        "k_slope_ratio": 0.096
+      },
+      "search_converged": true,
+      "search_rounds_completed": 2,
+      "selection_screen_nll": -45.64843110529725,
+      "final_seeds": [
+        242,
+        243,
+        244,
+        245,
+        246,
+        247,
+        248,
+        249,
+        250,
+        251,
+        252,
+        253,
+        254,
+        255,
+        256,
+        257,
+        258,
+        259,
+        260,
+        261,
+        262,
+        263,
+        264,
+        265,
+        266,
+        267,
+        268,
+        269,
+        270,
+        271
+      ],
+      "n_neurons": 60,
+      "k_trials": 3,
+      "observation_slope_a": 0.07982064406939587,
+      "observation_intercept_b": 0.046152850878158104,
+      "observation_tau": 0.02783353623207895,
+      "full_data_nll": -43.69912354372682,
+      "full_data_nlpd": -1.7479649417490728,
+      "frequency_diagnostics": {
+        "43": {
+          "nll": -20.009349784641294,
+          "nlpd": -2.0009349784641293,
+          "rmse": 0.03194053706982534,
+          "coverage_95": 1.0
+        },
+        "15": {
+          "nll": -16.892397027373196,
+          "nlpd": -1.8769330030414662,
+          "rmse": 0.03952148725341229,
+          "coverage_95": 1.0
+        },
+        "1.9": {
+          "nll": -6.79737673171233,
+          "nlpd": -1.132896121952055,
+          "rmse": 0.061587389039659234,
+          "coverage_95": 0.6666666666666666
+        }
+      },
+      "cache_digest": "86852c59585d72345d35fee7521b3a356046ff58937a77f038815b3b82c564ea",
+      "cache_reused": false,
+      "interpretation": "Full-data calibration fixes the downstream model after nested assessment; it is descriptive rather than out-of-sample evidence."
+    },
+    "result_interpretation": {
+      "manuscript_position": "cross-frequency mean-response benchmark",
+      "probability_transfer_supported": true,
+      "k_branch_selected": true,
+      "frequency_specific_rescaling_allowed": false
+    }
+  },
+  "s2_monte_carlo_nested": {
+    "study": "Monte Carlo stability of the nested-selected model",
+    "interpretation": "Seeds quantify numerical Monte Carlo stability, not experimental replication.",
+    "n_seeds": 30,
+    "seeds": [
+      242,
+      243,
+      244,
+      245,
+      246,
+      247,
+      248,
+      249,
+      250,
+      251,
+      252,
+      253,
+      254,
+      255,
+      256,
+      257,
+      258,
+      259,
+      260,
+      261,
+      262,
+      263,
+      264,
+      265,
+      266,
+      267,
+      268,
+      269,
+      270,
+      271
+    ],
+    "nlpd_mean": -1.6587951320976415,
+    "nlpd_sd": 0.13989088858420953,
+    "rmse_mean": 0.046692411478885226,
+    "rmse_sd": 0.00529119839858557,
+    "maximum_pointwise_sd_on_response_scale": 0.03793479114882645,
+    "observation_mapping_refit_per_seed": false,
+    "validation_source": "results/nested_predictive_validation_v1",
+    "validation_summary_sha256": "a302ef2277840746c235e665eb00bd08a80583a92e91610ab8e78905054bc249",
+    "validation_summary_fingerprint": "abe0aa3599a35125b28c7ec242ef1aa9dff6cf4448bf53141aaf127253fc6d28",
+    "response_metric": "mean_active_window_spike_count_per_neuron_trial",
+    "selected_candidate_id": "shared_mu_m0p25_sigma_0p6__ae_0p35__ai_0p14__ou_0p4__kon_g_0p2__r_30__s_0p096",
+    "selected_parameters": {
+      "threshold_profile_id": "shared_mu_m0p25_sigma_0p6",
+      "threshold_mu_log": -0.25,
+      "threshold_sigma_log": 0.6,
+      "synaptic_a_e": 0.35,
+      "synaptic_a_i": 0.14,
+      "shared_ou_std": 0.4,
+      "k_enabled": true,
+      "k_g_max": 0.2,
+      "k_threshold_ratio": 30.0,
+      "k_slope_ratio": 0.096
+    },
+    "n_neurons": 60,
+    "k_trials": 3,
+    "cache_reused": false,
+    "observation_model": {
+      "slope_a": 0.07982064406939587,
+      "intercept_b": 0.046152850878158104,
+      "tau": 0.02783353623207895,
+      "shared_across_mechanisms": true,
+      "refit_for_alternatives": false
+    },
+    "provenance": {
+      "timestamp_utc": "2026-07-16T14:06:39.079061+00:00",
+      "command": [
+        "src/menz_core/studies/nested_downstream.py",
+        "--validation-dir",
+        "results/nested_predictive_validation_v1",
+        "--workers",
+        "6"
+      ],
+      "python": {
+        "version": "3.13.5",
+        "implementation": "CPython",
+        "platform": "Windows-10-10.0.19045-SP0"
+      },
+      "packages": {
+        "menz_core": "0.1.0",
+        "numpy": "2.1.3",
+        "numba": "0.61.0",
+        "scipy": "1.15.3",
+        "matplotlib": "3.10.0"
+      },
+      "git": {
+        "available": true,
+        "commit": "3646f90a8aac4eb1ec92b2a8bd9270e06af10e83",
+        "dirty": true,
+        "status_short": "?? results/diagnostic_pre_cache_identity_20260716/\n?? results/diagnostic_pre_full_source_context_20260716/\n?? results/nested_predictive_validation_v1/\n?? results/s3_k_ablation_nested_v1/\n?? results/s4_model_comparison_nested_v1/"
+      },
+      "parameters": {
+        "study_id": "nested_s2_monte_carlo",
+        "selected_parameters": {
+          "threshold_profile_id": "shared_mu_m0p25_sigma_0p6",
+          "threshold_mu_log": -0.25,
+          "threshold_sigma_log": 0.6,
+          "synaptic_a_e": 0.35,
+          "synaptic_a_i": 0.14,
+          "shared_ou_std": 0.4,
+          "k_enabled": true,
+          "k_g_max": 0.2,
+          "k_threshold_ratio": 30.0,
+          "k_slope_ratio": 0.096
+        },
+        "observation_model": {
+          "slope_a": 0.07982064406939587,
+          "intercept_b": 0.046152850878158104,
+          "tau": 0.02783353623207895,
+          "shared_across_mechanisms": true,
+          "refit_for_alternatives": false
+        }
+      },
+      "seeds": [
+        242,
+        243,
+        244,
+        245,
+        246,
+        247,
+        248,
+        249,
+        250,
+        251,
+        252,
+        253,
+        254,
+        255,
+        256,
+        257,
+        258,
+        259,
+        260,
+        261,
+        262,
+        263,
+        264,
+        265,
+        266,
+        267,
+        268,
+        269,
+        270,
+        271
+      ],
+      "inputs": {
+        "results/nested_predictive_validation_v1/nested_validation_summary.json": {
+          "sha256": "a302ef2277840746c235e665eb00bd08a80583a92e91610ab8e78905054bc249"
+        },
+        "results/s4_model_comparison_nested_v1/mechanism_predictions.npz": {
+          "sha256": "8a4d023957e1e1dd061d39da424ce9d09e50b69590cb712076b9b555cb8db7e1"
+        }
+      },
+      "sources": {
+        "src/menz_core/acoustics.py": "8acba499ce395bf04dcaf92a62e5dfdde02b5294aeff6773064c80471a5823b6",
+        "src/menz_core/config.py": "f2258cf780a9ccb7067583b10b5d8ad645c9786edea5654ef4594f642a71122c",
+        "src/menz_core/data_io.py": "61591a521a7a55e625fe3505635c226a97abaa0fbd643d7ceb618dd850698992",
+        "src/menz_core/fig7c.py": "ac5e01207d4cb4c0e0d9d8fb507f96dc5c9d8ed73d414390c528368fe606bf66",
+        "src/menz_core/hh_model.py": "2ccfca73aae1498e1af7a0afe518623efec825358263cdd36acf9c55ae1b4f12",
+        "src/menz_core/mechanics.py": "82a5fb9062362695ebac3505b7410c1fb2fa2cb46df5267ca52d371a92520f03",
+        "src/menz_core/metrics.py": "fa1d28b92dc42ee024107136ac5f2301f651ef0c8cbf87e3630d9ef9f9388e8e",
+        "src/menz_core/observation_model.py": "4be8f811aafb114ae2d70828155c599603c28ea2d30a3ca152816c19ade0839d",
+        "src/menz_core/paths.py": "5a59e92f8752cdbd1ae497ad242bc933e4abd3024c4f66ddb598f6b3d54b1f43",
+        "src/menz_core/studies/common.py": "6dbce4aab42acc9f958b9a0a95e2cb4de6574b5b8230af9b407249d36b6b4e1c",
+        "src/menz_core/studies/nested_downstream.py": "946b049be4f24cbeddbe434b4f552329ddca3c601b401a700a4ddce259c9f99d",
+        "src/menz_core/studies/nested_predictive_validation.py": "8e31b8246d60203702a0382c3af9b76bc5cf2cda990e3da83ac437a5df9abaf4",
+        "src/menz_core/studies/s4_observation_model_comparison.py": "aa1f51736025f5d617516d74c194a3cc9f9065ce4d1ba71efc8b65b5e5925450"
+      },
+      "source_fingerprint": "44043f944cfe68d356444ecc35c0f090dbf5a0187e3755db96bc5c2d78d27098",
+      "config_snapshot": {
+        "LEGACY_S_HALF_LOGNORMAL": {
+          "43.0": [
+            -0.01,
+            1.5
+          ],
+          "15.0": [
+            0.5,
+            0.8
+          ],
+          "1.9": [
+            0.56,
+            1.0
+          ]
+        },
+        "LOCKED_THRESHOLD_PROFILE": {
+          "43.0": [
+            -0.25,
+            1.0
+          ],
+          "15.0": [
+            -0.25,
+            1.0
+          ],
+          "1.9": [
+            -0.25,
+            1.0
+          ]
+        },
+        "NOISE_BY_FREQ": {
+          "1.9": 0.5,
+          "15.0": 0.3,
+          "43.0": 0.3
+        },
+        "NOISE_MODEL": "ornstein_uhlenbeck_exact",
+        "NOISE_OU_TAU_MS": 5.0,
+        "HH_BIAS_UA_CM2": 3.5,
+        "HH_PULSE_ON_MS": 100.0,
+        "HH_SIM_DUR_MS": 150.0,
+        "MECH_K_G_MAX_MS_CM2": 0.2,
+        "MECH_K_RATIO": 30.0,
+        "MECH_K_SLOPE_RATIO": 0.08,
+        "MECH_G_MAX": 0.0,
+        "DIRECT_MECH_COMPARATOR_G_MAX_MS_CM2": 0.15
+      },
+      "output_files": [
+        "s2_seed_stability.csv",
+        "s2_pointwise_stability.csv",
+        "s2_summary.json"
+      ],
+      "source_hash_algorithm": "sha256-normalised-lf-v1"
+    },
+    "release_provenance_relock": {
+      "metadata_only": true,
+      "numerical_outputs_modified": false,
+      "source_commit": "3646f90a8aac4eb1ec92b2a8bd9270e06af10e83",
+      "reason": "Canonicalise line-ending-independent source hashes and remove worktree-specific absolute paths."
+    }
+  },
+  "s3_k_ablation_nested": {
+    "study": "Fixed-mapping K-branch ablation after nested selection",
+    "validation_source": "results/nested_predictive_validation_v1",
+    "validation_summary_sha256": "a302ef2277840746c235e665eb00bd08a80583a92e91610ab8e78905054bc249",
+    "validation_summary_fingerprint": "abe0aa3599a35125b28c7ec242ef1aa9dff6cf4448bf53141aaf127253fc6d28",
+    "response_metric": "mean_active_window_spike_count_per_neuron_trial",
+    "selected_candidate_id": "shared_mu_m0p25_sigma_0p6__ae_0p35__ai_0p14__ou_0p4__kon_g_0p2__r_30__s_0p096",
+    "selected_parameters": {
+      "threshold_profile_id": "shared_mu_m0p25_sigma_0p6",
+      "threshold_mu_log": -0.25,
+      "threshold_sigma_log": 0.6,
+      "synaptic_a_e": 0.35,
+      "synaptic_a_i": 0.14,
+      "shared_ou_std": 0.4,
+      "k_enabled": true,
+      "k_g_max": 0.2,
+      "k_threshold_ratio": 30.0,
+      "k_slope_ratio": 0.096
+    },
+    "seeds": [
+      242,
+      243,
+      244,
+      245,
+      246,
+      247,
+      248,
+      249,
+      250,
+      251,
+      252,
+      253,
+      254,
+      255,
+      256,
+      257,
+      258,
+      259,
+      260,
+      261,
+      262,
+      263,
+      264,
+      265,
+      266,
+      267,
+      268,
+      269,
+      270,
+      271
+    ],
+    "n_neurons": 60,
+    "k_trials": 3,
+    "cache_reused": false,
+    "observation_model": {
+      "slope_a": 0.07982064406939587,
+      "intercept_b": 0.046152850878158104,
+      "tau": 0.02783353623207895,
+      "shared_across_mechanisms": true,
+      "refit_for_alternatives": false
+    },
+    "status": "selected_k_on_fixed_mapping_ablation",
+    "primary_metric": "delta NLPD (K-OFF minus selected K-ON)",
+    "k_on": {
+      "mechanism_id": "hh_nested_selected_primary",
+      "n_seeds": 30,
+      "n_points": 25,
+      "nll": -43.69912354372683,
+      "nlpd": -1.747964941749073,
+      "rmse": 0.04336706105233214,
+      "observation_slope_a": 0.07982064406939587,
+      "observation_intercept_b": 0.046152850878158104,
+      "observation_tau": 0.02783353623207895,
+      "observation_mapping_refit": false,
+      "per_frequency": {
+        "43": {
+          "n_points": 10,
+          "nll": -20.009349784641294,
+          "nlpd": -2.0009349784641293,
+          "rmse": 0.03194053706982534,
+          "prediction_interval_coverage_95": 1.0
+        },
+        "15": {
+          "n_points": 9,
+          "nll": -16.892397027373196,
+          "nlpd": -1.8769330030414662,
+          "rmse": 0.03952148725341229,
+          "prediction_interval_coverage_95": 1.0
+        },
+        "1.9": {
+          "n_points": 6,
+          "nll": -6.79737673171233,
+          "nlpd": -1.132896121952055,
+          "rmse": 0.061587389039659234,
+          "prediction_interval_coverage_95": 0.6666666666666666
+        }
+      },
+      "label": "Nested-selected configuration",
+      "delta_nlpd_vs_primary": 0.0,
+      "per_frequency_delta_nlpd_vs_primary": {
+        "43": 0.0,
+        "15": 0.0,
+        "1.9": 0.0
+      }
+    },
+    "k_off": {
+      "mechanism_id": "hh_nested_k_off_ablation",
+      "n_seeds": 30,
+      "n_points": 25,
+      "nll": -38.21534264269452,
+      "nlpd": -1.5286137057077809,
+      "rmse": 0.05844384170740215,
+      "observation_slope_a": 0.07982064406939587,
+      "observation_intercept_b": 0.046152850878158104,
+      "observation_tau": 0.02783353623207895,
+      "observation_mapping_refit": false,
+      "per_frequency": {
+        "43": {
+          "n_points": 10,
+          "nll": -14.528724005330169,
+          "nlpd": -1.452872400533017,
+          "rmse": 0.06968517577267314,
+          "prediction_interval_coverage_95": 0.8
+        },
+        "15": {
+          "n_points": 9,
+          "nll": -16.887615330290632,
+          "nlpd": -1.8764017033656257,
+          "rmse": 0.03954972574322337,
+          "prediction_interval_coverage_95": 1.0
+        },
+        "1.9": {
+          "n_points": 6,
+          "nll": -6.799003307073722,
+          "nlpd": -1.1331672178456202,
+          "rmse": 0.06158219623131862,
+          "prediction_interval_coverage_95": 0.6666666666666666
+        }
+      },
+      "label": "Nested-selected model with K branch removed",
+      "delta_nlpd_vs_primary": 0.21935123604129214,
+      "per_frequency_delta_nlpd_vs_primary": {
+        "43": 0.5480625779311123,
+        "15": 0.0005312996758404243,
+        "1.9": -0.0002710958935652208
+      }
+    },
+    "delta_nlpd_k_off_minus_k_on": 0.21935123604129214,
+    "per_frequency_delta_nlpd_k_off_minus_k_on": {
+      "43": 0.5480625779311123,
+      "15": 0.0005312996758404243,
+      "1.9": -0.0002710958935652208
+    },
+    "seed_significance_test_performed": false,
+    "exploratory_k_scan_file": "s3_nested_k_search_trace.csv",
+    "provenance": {
+      "timestamp_utc": "2026-07-16T14:06:38.983692+00:00",
+      "command": [
+        "src/menz_core/studies/nested_downstream.py",
+        "--validation-dir",
+        "results/nested_predictive_validation_v1",
+        "--workers",
+        "6"
+      ],
+      "python": {
+        "version": "3.13.5",
+        "implementation": "CPython",
+        "platform": "Windows-10-10.0.19045-SP0"
+      },
+      "packages": {
+        "menz_core": "0.1.0",
+        "numpy": "2.1.3",
+        "numba": "0.61.0",
+        "scipy": "1.15.3",
+        "matplotlib": "3.10.0"
+      },
+      "git": {
+        "available": true,
+        "commit": "3646f90a8aac4eb1ec92b2a8bd9270e06af10e83",
+        "dirty": true,
+        "status_short": "?? results/diagnostic_pre_cache_identity_20260716/\n?? results/diagnostic_pre_full_source_context_20260716/\n?? results/nested_predictive_validation_v1/\n?? results/s3_k_ablation_nested_v1/\n?? results/s4_model_comparison_nested_v1/"
+      },
+      "parameters": {
+        "study_id": "nested_s3_k_ablation",
+        "selected_parameters": {
+          "threshold_profile_id": "shared_mu_m0p25_sigma_0p6",
+          "threshold_mu_log": -0.25,
+          "threshold_sigma_log": 0.6,
+          "synaptic_a_e": 0.35,
+          "synaptic_a_i": 0.14,
+          "shared_ou_std": 0.4,
+          "k_enabled": true,
+          "k_g_max": 0.2,
+          "k_threshold_ratio": 30.0,
+          "k_slope_ratio": 0.096
+        },
+        "observation_model": {
+          "slope_a": 0.07982064406939587,
+          "intercept_b": 0.046152850878158104,
+          "tau": 0.02783353623207895,
+          "shared_across_mechanisms": true,
+          "refit_for_alternatives": false
+        }
+      },
+      "seeds": [
+        242,
+        243,
+        244,
+        245,
+        246,
+        247,
+        248,
+        249,
+        250,
+        251,
+        252,
+        253,
+        254,
+        255,
+        256,
+        257,
+        258,
+        259,
+        260,
+        261,
+        262,
+        263,
+        264,
+        265,
+        266,
+        267,
+        268,
+        269,
+        270,
+        271
+      ],
+      "inputs": {
+        "results/nested_predictive_validation_v1/nested_validation_summary.json": {
+          "sha256": "a302ef2277840746c235e665eb00bd08a80583a92e91610ab8e78905054bc249"
+        },
+        "results/s4_model_comparison_nested_v1/mechanism_predictions.npz": {
+          "sha256": "8a4d023957e1e1dd061d39da424ce9d09e50b69590cb712076b9b555cb8db7e1"
+        }
+      },
+      "sources": {
+        "src/menz_core/acoustics.py": "8acba499ce395bf04dcaf92a62e5dfdde02b5294aeff6773064c80471a5823b6",
+        "src/menz_core/config.py": "f2258cf780a9ccb7067583b10b5d8ad645c9786edea5654ef4594f642a71122c",
+        "src/menz_core/data_io.py": "61591a521a7a55e625fe3505635c226a97abaa0fbd643d7ceb618dd850698992",
+        "src/menz_core/fig7c.py": "ac5e01207d4cb4c0e0d9d8fb507f96dc5c9d8ed73d414390c528368fe606bf66",
+        "src/menz_core/hh_model.py": "2ccfca73aae1498e1af7a0afe518623efec825358263cdd36acf9c55ae1b4f12",
+        "src/menz_core/mechanics.py": "82a5fb9062362695ebac3505b7410c1fb2fa2cb46df5267ca52d371a92520f03",
+        "src/menz_core/metrics.py": "fa1d28b92dc42ee024107136ac5f2301f651ef0c8cbf87e3630d9ef9f9388e8e",
+        "src/menz_core/observation_model.py": "4be8f811aafb114ae2d70828155c599603c28ea2d30a3ca152816c19ade0839d",
+        "src/menz_core/paths.py": "5a59e92f8752cdbd1ae497ad242bc933e4abd3024c4f66ddb598f6b3d54b1f43",
+        "src/menz_core/studies/common.py": "6dbce4aab42acc9f958b9a0a95e2cb4de6574b5b8230af9b407249d36b6b4e1c",
+        "src/menz_core/studies/nested_downstream.py": "946b049be4f24cbeddbe434b4f552329ddca3c601b401a700a4ddce259c9f99d",
+        "src/menz_core/studies/nested_predictive_validation.py": "8e31b8246d60203702a0382c3af9b76bc5cf2cda990e3da83ac437a5df9abaf4",
+        "src/menz_core/studies/s4_observation_model_comparison.py": "aa1f51736025f5d617516d74c194a3cc9f9065ce4d1ba71efc8b65b5e5925450"
+      },
+      "source_fingerprint": "44043f944cfe68d356444ecc35c0f090dbf5a0187e3755db96bc5c2d78d27098",
+      "config_snapshot": {
+        "LEGACY_S_HALF_LOGNORMAL": {
+          "43.0": [
+            -0.01,
+            1.5
+          ],
+          "15.0": [
+            0.5,
+            0.8
+          ],
+          "1.9": [
+            0.56,
+            1.0
+          ]
+        },
+        "LOCKED_THRESHOLD_PROFILE": {
+          "43.0": [
+            -0.25,
+            1.0
+          ],
+          "15.0": [
+            -0.25,
+            1.0
+          ],
+          "1.9": [
+            -0.25,
+            1.0
+          ]
+        },
+        "NOISE_BY_FREQ": {
+          "1.9": 0.5,
+          "15.0": 0.3,
+          "43.0": 0.3
+        },
+        "NOISE_MODEL": "ornstein_uhlenbeck_exact",
+        "NOISE_OU_TAU_MS": 5.0,
+        "HH_BIAS_UA_CM2": 3.5,
+        "HH_PULSE_ON_MS": 100.0,
+        "HH_SIM_DUR_MS": 150.0,
+        "MECH_K_G_MAX_MS_CM2": 0.2,
+        "MECH_K_RATIO": 30.0,
+        "MECH_K_SLOPE_RATIO": 0.08,
+        "MECH_G_MAX": 0.0,
+        "DIRECT_MECH_COMPARATOR_G_MAX_MS_CM2": 0.15
+      },
+      "output_files": [
+        "s3_predictions.csv",
+        "s3_nested_k_search_trace.csv",
+        "s3_summary.json"
+      ],
+      "source_hash_algorithm": "sha256-normalised-lf-v1"
+    },
+    "release_provenance_relock": {
+      "metadata_only": true,
+      "numerical_outputs_modified": false,
+      "source_commit": "3646f90a8aac4eb1ec92b2a8bd9270e06af10e83",
+      "reason": "Canonicalise line-ending-independent source hashes and remove worktree-specific absolute paths."
+    }
+  },
+  "s4_model_comparison_nested": {
+    "study": "Mechanism alternatives under the fixed nested observation model",
+    "validation_source": "results/nested_predictive_validation_v1",
+    "validation_summary_sha256": "a302ef2277840746c235e665eb00bd08a80583a92e91610ab8e78905054bc249",
+    "validation_summary_fingerprint": "abe0aa3599a35125b28c7ec242ef1aa9dff6cf4448bf53141aaf127253fc6d28",
+    "response_metric": "mean_active_window_spike_count_per_neuron_trial",
+    "selected_candidate_id": "shared_mu_m0p25_sigma_0p6__ae_0p35__ai_0p14__ou_0p4__kon_g_0p2__r_30__s_0p096",
+    "selected_parameters": {
+      "threshold_profile_id": "shared_mu_m0p25_sigma_0p6",
+      "threshold_mu_log": -0.25,
+      "threshold_sigma_log": 0.6,
+      "synaptic_a_e": 0.35,
+      "synaptic_a_i": 0.14,
+      "shared_ou_std": 0.4,
+      "k_enabled": true,
+      "k_g_max": 0.2,
+      "k_threshold_ratio": 30.0,
+      "k_slope_ratio": 0.096
+    },
+    "seeds": [
+      242,
+      243,
+      244,
+      245,
+      246,
+      247,
+      248,
+      249,
+      250,
+      251,
+      252,
+      253,
+      254,
+      255,
+      256,
+      257,
+      258,
+      259,
+      260,
+      261,
+      262,
+      263,
+      264,
+      265,
+      266,
+      267,
+      268,
+      269,
+      270,
+      271
+    ],
+    "n_neurons": 60,
+    "k_trials": 3,
+    "cache_reused": false,
+    "observation_model": {
+      "slope_a": 0.07982064406939587,
+      "intercept_b": 0.046152850878158104,
+      "tau": 0.02783353623207895,
+      "shared_across_mechanisms": true,
+      "refit_for_alternatives": false
+    },
+    "primary_metric": "NLPD under the fixed full-data shared observation model",
+    "mechanisms": [
+      {
+        "mechanism_id": "hh_nested_selected_primary",
+        "n_seeds": 30,
+        "n_points": 25,
+        "nll": -43.69912354372683,
+        "nlpd": -1.747964941749073,
+        "rmse": 0.04336706105233214,
+        "observation_slope_a": 0.07982064406939587,
+        "observation_intercept_b": 0.046152850878158104,
+        "observation_tau": 0.02783353623207895,
+        "observation_mapping_refit": false,
+        "per_frequency": {
+          "43": {
+            "n_points": 10,
+            "nll": -20.009349784641294,
+            "nlpd": -2.0009349784641293,
+            "rmse": 0.03194053706982534,
+            "prediction_interval_coverage_95": 1.0
+          },
+          "15": {
+            "n_points": 9,
+            "nll": -16.892397027373196,
+            "nlpd": -1.8769330030414662,
+            "rmse": 0.03952148725341229,
+            "prediction_interval_coverage_95": 1.0
+          },
+          "1.9": {
+            "n_points": 6,
+            "nll": -6.79737673171233,
+            "nlpd": -1.132896121952055,
+            "rmse": 0.061587389039659234,
+            "prediction_interval_coverage_95": 0.6666666666666666
+          }
+        },
+        "label": "Nested-selected configuration",
+        "delta_nlpd_vs_primary": 0.0,
+        "per_frequency_delta_nlpd_vs_primary": {
+          "43": 0.0,
+          "15": 0.0,
+          "1.9": 0.0
+        }
+      },
+      {
+        "mechanism_id": "hh_nested_k_off_ablation",
+        "n_seeds": 30,
+        "n_points": 25,
+        "nll": -38.21534264269452,
+        "nlpd": -1.5286137057077809,
+        "rmse": 0.05844384170740215,
+        "observation_slope_a": 0.07982064406939587,
+        "observation_intercept_b": 0.046152850878158104,
+        "observation_tau": 0.02783353623207895,
+        "observation_mapping_refit": false,
+        "per_frequency": {
+          "43": {
+            "n_points": 10,
+            "nll": -14.528724005330169,
+            "nlpd": -1.452872400533017,
+            "rmse": 0.06968517577267314,
+            "prediction_interval_coverage_95": 0.8
+          },
+          "15": {
+            "n_points": 9,
+            "nll": -16.887615330290632,
+            "nlpd": -1.8764017033656257,
+            "rmse": 0.03954972574322337,
+            "prediction_interval_coverage_95": 1.0
+          },
+          "1.9": {
+            "n_points": 6,
+            "nll": -6.799003307073722,
+            "nlpd": -1.1331672178456202,
+            "rmse": 0.06158219623131862,
+            "prediction_interval_coverage_95": 0.6666666666666666
+          }
+        },
+        "label": "Nested-selected model with K branch removed",
+        "delta_nlpd_vs_primary": 0.21935123604129214,
+        "per_frequency_delta_nlpd_vs_primary": {
+          "43": 0.5480625779311123,
+          "15": 0.0005312996758404243,
+          "1.9": -0.0002710958935652208
+        }
+      },
+      {
+        "mechanism_id": "hh_nested_k_off_plus_direct",
+        "n_seeds": 30,
+        "n_points": 25,
+        "nll": 90.53429112298215,
+        "nlpd": 3.6213716449192863,
+        "rmse": 0.13902996149097574,
+        "observation_slope_a": 0.07982064406939587,
+        "observation_intercept_b": 0.046152850878158104,
+        "observation_tau": 0.02783353623207895,
+        "observation_mapping_refit": false,
+        "per_frequency": {
+          "43": {
+            "n_points": 10,
+            "nll": 12.70961048343326,
+            "nlpd": 1.270961048343326,
+            "rmse": 0.1313259918783574,
+            "prediction_interval_coverage_95": 0.4
+          },
+          "15": {
+            "n_points": 9,
+            "nll": 35.56935166859871,
+            "nlpd": 3.952150185399857,
+            "rmse": 0.13953185769021462,
+            "prediction_interval_coverage_95": 0.4444444444444444
+          },
+          "1.9": {
+            "n_points": 6,
+            "nll": 42.25532897095019,
+            "nlpd": 7.042554828491698,
+            "rmse": 0.1503029383067578,
+            "prediction_interval_coverage_95": 0.5
+          }
+        },
+        "label": "K-OFF plus fixed direct-current comparator",
+        "delta_nlpd_vs_primary": 5.369336586668359,
+        "per_frequency_delta_nlpd_vs_primary": {
+          "43": 3.2718960268074553,
+          "15": 5.829083188441323,
+          "1.9": 8.175450950443754
+        }
+      }
+    ],
+    "phenomenological_branch_included": false,
+    "provenance": {
+      "timestamp_utc": "2026-07-16T14:06:38.865879+00:00",
+      "command": [
+        "src/menz_core/studies/nested_downstream.py",
+        "--validation-dir",
+        "results/nested_predictive_validation_v1",
+        "--workers",
+        "6"
+      ],
+      "python": {
+        "version": "3.13.5",
+        "implementation": "CPython",
+        "platform": "Windows-10-10.0.19045-SP0"
+      },
+      "packages": {
+        "menz_core": "0.1.0",
+        "numpy": "2.1.3",
+        "numba": "0.61.0",
+        "scipy": "1.15.3",
+        "matplotlib": "3.10.0"
+      },
+      "git": {
+        "available": true,
+        "commit": "3646f90a8aac4eb1ec92b2a8bd9270e06af10e83",
+        "dirty": true,
+        "status_short": "?? results/diagnostic_pre_cache_identity_20260716/\n?? results/diagnostic_pre_full_source_context_20260716/\n?? results/nested_predictive_validation_v1/\n?? results/s4_model_comparison_nested_v1/"
+      },
+      "parameters": {
+        "study_id": "nested_s4_mechanism_comparison",
+        "selected_parameters": {
+          "threshold_profile_id": "shared_mu_m0p25_sigma_0p6",
+          "threshold_mu_log": -0.25,
+          "threshold_sigma_log": 0.6,
+          "synaptic_a_e": 0.35,
+          "synaptic_a_i": 0.14,
+          "shared_ou_std": 0.4,
+          "k_enabled": true,
+          "k_g_max": 0.2,
+          "k_threshold_ratio": 30.0,
+          "k_slope_ratio": 0.096
+        },
+        "observation_model": {
+          "slope_a": 0.07982064406939587,
+          "intercept_b": 0.046152850878158104,
+          "tau": 0.02783353623207895,
+          "shared_across_mechanisms": true,
+          "refit_for_alternatives": false
+        }
+      },
+      "seeds": [
+        242,
+        243,
+        244,
+        245,
+        246,
+        247,
+        248,
+        249,
+        250,
+        251,
+        252,
+        253,
+        254,
+        255,
+        256,
+        257,
+        258,
+        259,
+        260,
+        261,
+        262,
+        263,
+        264,
+        265,
+        266,
+        267,
+        268,
+        269,
+        270,
+        271
+      ],
+      "inputs": {
+        "results/nested_predictive_validation_v1/nested_validation_summary.json": {
+          "sha256": "a302ef2277840746c235e665eb00bd08a80583a92e91610ab8e78905054bc249"
+        },
+        "results/s4_model_comparison_nested_v1/mechanism_predictions.npz": {
+          "sha256": "8a4d023957e1e1dd061d39da424ce9d09e50b69590cb712076b9b555cb8db7e1"
+        }
+      },
+      "sources": {
+        "src/menz_core/acoustics.py": "8acba499ce395bf04dcaf92a62e5dfdde02b5294aeff6773064c80471a5823b6",
+        "src/menz_core/config.py": "f2258cf780a9ccb7067583b10b5d8ad645c9786edea5654ef4594f642a71122c",
+        "src/menz_core/data_io.py": "61591a521a7a55e625fe3505635c226a97abaa0fbd643d7ceb618dd850698992",
+        "src/menz_core/fig7c.py": "ac5e01207d4cb4c0e0d9d8fb507f96dc5c9d8ed73d414390c528368fe606bf66",
+        "src/menz_core/hh_model.py": "2ccfca73aae1498e1af7a0afe518623efec825358263cdd36acf9c55ae1b4f12",
+        "src/menz_core/mechanics.py": "82a5fb9062362695ebac3505b7410c1fb2fa2cb46df5267ca52d371a92520f03",
+        "src/menz_core/metrics.py": "fa1d28b92dc42ee024107136ac5f2301f651ef0c8cbf87e3630d9ef9f9388e8e",
+        "src/menz_core/observation_model.py": "4be8f811aafb114ae2d70828155c599603c28ea2d30a3ca152816c19ade0839d",
+        "src/menz_core/paths.py": "5a59e92f8752cdbd1ae497ad242bc933e4abd3024c4f66ddb598f6b3d54b1f43",
+        "src/menz_core/studies/common.py": "6dbce4aab42acc9f958b9a0a95e2cb4de6574b5b8230af9b407249d36b6b4e1c",
+        "src/menz_core/studies/nested_downstream.py": "946b049be4f24cbeddbe434b4f552329ddca3c601b401a700a4ddce259c9f99d",
+        "src/menz_core/studies/nested_predictive_validation.py": "8e31b8246d60203702a0382c3af9b76bc5cf2cda990e3da83ac437a5df9abaf4",
+        "src/menz_core/studies/s4_observation_model_comparison.py": "aa1f51736025f5d617516d74c194a3cc9f9065ce4d1ba71efc8b65b5e5925450"
+      },
+      "source_fingerprint": "44043f944cfe68d356444ecc35c0f090dbf5a0187e3755db96bc5c2d78d27098",
+      "config_snapshot": {
+        "LEGACY_S_HALF_LOGNORMAL": {
+          "43.0": [
+            -0.01,
+            1.5
+          ],
+          "15.0": [
+            0.5,
+            0.8
+          ],
+          "1.9": [
+            0.56,
+            1.0
+          ]
+        },
+        "LOCKED_THRESHOLD_PROFILE": {
+          "43.0": [
+            -0.25,
+            1.0
+          ],
+          "15.0": [
+            -0.25,
+            1.0
+          ],
+          "1.9": [
+            -0.25,
+            1.0
+          ]
+        },
+        "NOISE_BY_FREQ": {
+          "1.9": 0.5,
+          "15.0": 0.3,
+          "43.0": 0.3
+        },
+        "NOISE_MODEL": "ornstein_uhlenbeck_exact",
+        "NOISE_OU_TAU_MS": 5.0,
+        "HH_BIAS_UA_CM2": 3.5,
+        "HH_PULSE_ON_MS": 100.0,
+        "HH_SIM_DUR_MS": 150.0,
+        "MECH_K_G_MAX_MS_CM2": 0.2,
+        "MECH_K_RATIO": 30.0,
+        "MECH_K_SLOPE_RATIO": 0.08,
+        "MECH_G_MAX": 0.0,
+        "DIRECT_MECH_COMPARATOR_G_MAX_MS_CM2": 0.15
+      },
+      "output_files": [
+        "mechanism_predictions.npz",
+        "mechanism_predictions_long.csv",
+        "mechanism_predictions.csv",
+        "s4_summary.json"
+      ],
+      "source_hash_algorithm": "sha256-normalised-lf-v1"
+    },
+    "release_provenance_relock": {
+      "metadata_only": true,
+      "numerical_outputs_modified": false,
+      "source_commit": "3646f90a8aac4eb1ec92b2a8bd9270e06af10e83",
+      "reason": "Canonicalise line-ending-independent source hashes and remove worktree-specific absolute paths."
+    }
+  },
+  "provenance": {
+    "timestamp_utc": "2026-07-16T16:51:14.168438+00:00",
+    "command": [
+      "src/menz_core/reporting/nested_manuscript_numbers.py",
+      "--out",
+      "results\\manuscript_numbers_nested_v1.json"
+    ],
+    "python": {
+      "version": "3.13.5",
+      "implementation": "CPython",
+      "platform": "Windows-10-10.0.19045-SP0"
+    },
+    "packages": {
+      "menz_core": "0.1.0",
+      "numpy": "2.1.3",
+      "numba": "0.61.0",
+      "scipy": "1.15.3",
+      "matplotlib": "3.10.0"
+    },
+    "git": {
+      "available": true,
+      "commit": "ec784b5475c97c70b11ceee022fa7ca1aa595670",
+      "dirty": false,
+      "status_short": ""
+    },
+    "parameters": {
+      "artifact_set": "nested_leave_one_frequency_out_v1",
+      "selected_parameters": {
+        "threshold_profile_id": "shared_mu_m0p25_sigma_0p6",
+        "threshold_mu_log": -0.25,
+        "threshold_sigma_log": 0.6,
+        "synaptic_a_e": 0.35,
+        "synaptic_a_i": 0.14,
+        "shared_ou_std": 0.4,
+        "k_enabled": true,
+        "k_g_max": 0.2,
+        "k_threshold_ratio": 30.0,
+        "k_slope_ratio": 0.096
+      }
+    },
+    "seeds": [],
+    "inputs": {
+      "results\\nested_predictive_validation_v1\\nested_validation_summary.json": {
+        "sha256": "a302ef2277840746c235e665eb00bd08a80583a92e91610ab8e78905054bc249"
+      },
+      "results\\s2_monte_carlo_nested_v1\\s2_summary.json": {
+        "sha256": "65e801d32c3f7dec727a735ddf64bc0ef77a31e89b8fd6428c6ef89850bcb2fa"
+      },
+      "results\\s3_k_ablation_nested_v1\\s3_summary.json": {
+        "sha256": "f8a397bcca7615829e1668ba0e4a39549eca2b5d68b7456fdd6c03d1f29f6e97"
+      },
+      "results\\s4_model_comparison_nested_v1\\s4_summary.json": {
+        "sha256": "51188ab71bb8dac4872aac44f886300bd0ff861bf7bdadd348a44b13ae4343a7"
+      }
+    },
+    "sources": {
+      "src/menz_core/reporting/nested_manuscript_numbers.py": "6ba69d3d547f634c3a53bdb5585c99f1d8777775d075b45b8b169bcdbc4a4a57"
+    },
+    "source_fingerprint": "66ae7ef8ac9c9d16925857e71bfba037bf0535132630ced2dc82a3f994377bdc",
+    "config_snapshot": {
+      "LEGACY_S_HALF_LOGNORMAL": {
+        "43.0": [
+          -0.01,
+          1.5
+        ],
+        "15.0": [
+          0.5,
+          0.8
+        ],
+        "1.9": [
+          0.56,
+          1.0
+        ]
+      },
+      "LOCKED_THRESHOLD_PROFILE": {
+        "43.0": [
+          -0.25,
+          1.0
+        ],
+        "15.0": [
+          -0.25,
+          1.0
+        ],
+        "1.9": [
+          -0.25,
+          1.0
+        ]
+      },
+      "NOISE_BY_FREQ": {
+        "1.9": 0.5,
+        "15.0": 0.3,
+        "43.0": 0.3
+      },
+      "NOISE_MODEL": "ornstein_uhlenbeck_exact",
+      "NOISE_OU_TAU_MS": 5.0,
+      "HH_BIAS_UA_CM2": 3.5,
+      "HH_PULSE_ON_MS": 100.0,
+      "HH_SIM_DUR_MS": 150.0,
+      "MECH_K_G_MAX_MS_CM2": 0.2,
+      "MECH_K_RATIO": 30.0,
+      "MECH_K_SLOPE_RATIO": 0.08,
+      "MECH_G_MAX": 0.0,
+      "DIRECT_MECH_COMPARATOR_G_MAX_MS_CM2": 0.15
+    },
+    "output_files": [
+      "manuscript_numbers_nested_v1.json"
+    ]
+  }
+}
