@@ -4,7 +4,7 @@
 
 This repository accompanies the study *Shared-Scale Predictive Benchmarking of an Acoustic-Radiation-Force Model for Frequency-Dependent Retinal Ganglion Cell Responses*. It provides the processed numerical inputs, point-level model outputs, metadata, and source code required to verify the principal quantitative results reported in that study.
 
-The package is intended as a focused verification archive. It does not reproduce the complete manuscript project and therefore excludes manuscript source files, rendered figures, historical analyses, temporary files, caches, and duplicate binary outputs. The included materials are sufficient to inspect the reported analyses and to reproduce the key summary metrics from the deposited outputs.
+This repository is a curated minimal dataset designed to support transparent verification of the study's principal quantitative findings. It includes the processed inputs, point-level outputs, metadata, and code required to reproduce the reported key metrics. To keep the deposition focused, manuscript-production files and non-essential computational artifacts are not included.
 
 ## Scope of the deposited materials
 
